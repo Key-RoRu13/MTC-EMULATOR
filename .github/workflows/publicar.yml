@@ -1,0 +1,42 @@
+name: Publicar en GitHub Pages
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages
+  cancel-in-progress: true
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+      - run: pip install -r scripts/requirements.txt
+      - name: Convertir los balotarios
+        run: python scripts/extraer.py
+      - name: Mostrar la revisión
+        if: always()
+        run: if [ -f revision.md ]; then cat revision.md >> "$GITHUB_STEP_SUMMARY"; fi
+      - name: Preparar el sitio
+        run: |
+          mkdir sitio
+          cp -r index.html estilos.css app.js sw.js manifest.webmanifest iconos fuentes datos sitio/
+          mkdir sitio/balotarios
+          find balotarios -iname '*.pdf' -exec cp {} sitio/balotarios/ \;
+          sed -i "s/__VERSION__/${GITHUB_SHA}/" sitio/sw.js
+      - uses: actions/configure-pages@v6
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: sitio
+      - id: despliegue
+        uses: actions/deploy-pages@v5

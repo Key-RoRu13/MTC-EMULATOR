@@ -1,0 +1,3416 @@
+{
+ "categoria": "B-IIc",
+ "oficial": true,
+ "preguntas": [
+  {
+   "id": 1,
+   "pregunta": "Con respecto a las definiciones de acera y/o de calzada marque la respuesta correcta.",
+   "opciones": [
+    "Ambas son una parte de la vía y están destinadas a la circulación de vehículos",
+    "La calzada es una parte de la vía destinada a la circulación de vehículos y eventualmente al cruce de peatones y animales.",
+    "Por lo general en la acera circulan vehículos",
+    "La acera es parte de la vía en la cual excepcionalmente pueden circular personas."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 2º del Código de Tránsito",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 2,
+   "pregunta": "Es una prerrogativa de un peatón o conductor de un vehículo para proseguir su marcha en precedencia a otro peatón o vehículo.",
+   "opciones": [
+    "Paso a desnivel",
+    "Paso a nivel",
+    "Paso Peatonal",
+    "Derecho de paso."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 2º del Código de Tránsito",
+   "correcta": 3,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 3,
+   "pregunta": "En una intersección y ante la señal correspondiente, ______ es un límite para que el vehículo se detenga",
+   "opciones": [
+    "La Línea Transversal marcada en la calzada",
+    "La isla",
+    "La Línea de Parada",
+    "La a y la c son correctas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 2º del Código de Tránsito",
+   "correcta": 3,
+   "tema": "Semáforos y marcas viales"
+  },
+  {
+   "id": 4,
+   "pregunta": "Es el Reglamento que establece la clasificación y nomenclatura de las vías",
+   "opciones": [
+    "El TUO de Tránsito",
+    "Reglamento Nacional de Gestión de Infraestructura Vial.",
+    "El Reglamento Nacional de Jerarquización Vial",
+    "a y b son correctas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 11º del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 5,
+   "pregunta": "La calzada, la acera y la berma son algunos de los elementos que conforman",
+   "opciones": [
+    "El estacionamiento",
+    "El equipamiento de servicios necesarios",
+    "El Carril",
+    "La vía"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 9º del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 6,
+   "pregunta": "No está Prohibido en la vía",
+   "opciones": [
+    "Recoger o dejar pasajeros o carga en lugares no autorizados.",
+    "Destinar las calzadas a otro uso que no sea el tránsito y el estacionamiento",
+    "Recoger o dejar pasajeros en lugares autorizados.",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Numeral 9) del artículo 24º del Código de Tránsito",
+   "correcta": 2,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 7,
+   "pregunta": "Con respecto al Manual de Dispositivos de Control del Tránsito Automotor para Calles y Carreteras marque la respuesta correcta",
+   "opciones": [
+    "Establece el modo de empleo de los diferentes dispositivos de control del tránsito, clasificación, funcionalidad, color, tamaño",
+    "Fue actualizado por última vez en el año 2016",
+    "Ninguna de las anteriores",
+    "a y b son correctas."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: El Manual de Dispositivos de Control del Tránsito Automotor para Calles y Carreteras fue actualizado mediante Resolución Directoral N° 16-2016-MTC/14 de fecha 31 de mayo del 2016. Disponible en: http://www.mtc.gob.pe/transportes/caminos/norm as_carreteras/manuales.html",
+   "correcta": 3,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 8,
+   "pregunta": "Son algunos de los dispositivos de control de tránsito automotor para calles y carreteras",
+   "opciones": [
+    "Señales Verticales, Marcas en el Pavimento, Espejos.",
+    "Señales Verticales, Marcas en el Pavimento, Radios.",
+    "Señales Verticales y Horizontales (Marcas en el Pavimento), Semáforos",
+    "Espejos, radios y semáforos"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 33 del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 9,
+   "pregunta": "Señale la respuesta correcta respecto de la obediencia a los dispositivos de control o regulación del tránsito.",
+   "opciones": [
+    "Los conductores y los peatones están obligados a su obediencia solo cuando la Policía Nacional asignada al Tránsito lo indique.",
+    "Los conductores y los peatones están obligados a su obediencia, salvo instrucción en contrario de la Policía Nacional asignada al Tránsito.",
+    "Solo los conductores están obligados a su obediencia",
+    "Los conductores están obligados a su obediencia, sin excepción alguna."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 38 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 10,
+   "pregunta": "Las señalares verticales se clasifican:",
+   "opciones": [
+    "i. Reguladoras, ii. De reglamentación y iii. De advertencia",
+    "i. Informativas, ii. De reglamentación y iii. Preventivas",
+    "i. Reguladoras, ii. De advertencia y iii. Preventivas",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 42 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 11,
+   "pregunta": "Las señales verticales de tránsito que tienen por finalidad indicar prohibición, restricción o limitación en el uso de la vía son denominadas",
+   "opciones": [
+    "Reguladoras",
+    "Informativas",
+    "Preventivas",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 42 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 12,
+   "pregunta": "Las señales verticales de tránsito que tienen por finalidad advertir a los usuarios de la existencia y naturaleza de un peligro en la vía son denominadas",
+   "opciones": [
+    "Informativas",
+    "Preventivas",
+    "Reguladoras"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 42 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 13,
+   "pregunta": "Cuál de la siguiente señal vertical es informativa:",
+   "opciones": [
+    "",
+    "",
+    ""
+   ],
+   "opciones_img": [
+    "datos/img/B-IIc/13-a.webp",
+    "datos/img/B-IIc/13-b.webp",
+    "datos/img/B-IIc/13-c.webp"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 42 del Código de Tránsito y numeral 2.10.3 del Manual de dispositivos y Control de Tránsito.",
+   "correcta": 0,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 14,
+   "pregunta": "Cuál de la siguiente señal vertical es preventiva:",
+   "opciones": [
+    "",
+    "",
+    "",
+    "La a y c son correctas."
+   ],
+   "opciones_img": [
+    "datos/img/B-IIc/14-a.webp",
+    "datos/img/B-IIc/14-b.webp",
+    "datos/img/B-IIc/14-c.webp",
+    null
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 42 del Código de Tránsito y numeral 2.10.2 del Manual de dispositivos y Control de Tránsito.",
+   "correcta": 3,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 15,
+   "pregunta": "Cuál de la siguiente señal vertical es reguladora o de reglamentación:",
+   "opciones": [
+    "",
+    "",
+    "",
+    "Solo la b es incorrecta"
+   ],
+   "opciones_img": [
+    "datos/img/B-IIc/15-a.webp",
+    "datos/img/B-IIc/15-b.webp",
+    "datos/img/B-IIc/15-c.webp",
+    null
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 42 del Código de Tránsito y numeral 2.10.1 del Manual de dispositivos y Control de Tránsito.",
+   "correcta": 3,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 16,
+   "pregunta": "Las señales verticales preventivas tienen, por lo general, la siguiente forma:",
+   "opciones": [
+    "Rectangular",
+    "Romboidal",
+    "Triangulo tipo banderola"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 43 del Código de Tránsito",
+   "correcta": 1,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 17,
+   "pregunta": "Las ______ tienen, por lo general, forma circular inscrita dentro de una placa rectangular en la que también esté contenida la leyenda explicativa del símbolo.",
+   "opciones": [
+    "Señales verticales reguladoras",
+    "Señales verticales de información",
+    "Señales verticales preventivas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 43 del Código de Tránsito",
+   "correcta": 0,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 18,
+   "pregunta": "La señal vertical preventiva \"Cruz de San Andrés\" significa:",
+   "opciones": [
+    "Paso a desnivel de autopista",
+    "Paso a nivel de autopista",
+    "Paso a nivel de línea férrea"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Numeral 2.10.2 del Manual de dispositivos y Control de Tránsito (Descripción de Señales - Señales de prevención)",
+   "correcta": 2,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 19,
+   "pregunta": "La señal vertical reglamentaria R-6 Prohibido voltear a la izquierda significa que:",
+   "opciones": [
+    "Está prohibido voltear a la izquierda, y por tanto también el giro en U",
+    "Está prohibido voltear a la izquierda, sin embargo, esta permitido el giro en U",
+    "No está permitido el giro a la izquierda con luz roja.",
+    "Ninguna de las anteriores."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Numeral 2.10.1 del Manual de dispositivos y Control de Tránsito (Descripción de Señales - Señales de reguladoras)",
+   "correcta": 0,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 20,
+   "pregunta": "La señal vertical reglamentaria R-3 significa que:",
+   "opciones": [
+    "Nos acercamos a una zona restringida al tránsito.",
+    "Nos aproximamos a un tramo de circulación unidireccional en el sentido indicado por la fecha.",
+    "Debemos circular sólo en la dirección y sentido indicado por la flecha.",
+    "Ninguna de las anteriores"
+   ],
+   "imagen": "datos/img/B-IIc/20.webp",
+   "grupo": "general",
+   "explicacion": "Fundamento: Numeral 2.10.1 del Manual de dispositivos y Control de Tránsito (Descripción de Señales - Señales de reguladoras)",
+   "correcta": 2,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 21,
+   "pregunta": "Las señales verticales informativas tienen por objeto:",
+   "opciones": [
+    "Notificar a los usuarios de la vía de la existencia de un peligro y la naturaleza de éste.",
+    "Advertir a los usuarios de la vía de la existencia de un peligro y la naturaleza de éste.",
+    "Identificar las vías y guiar al usuario proporcionándole la información que pueda necesitar."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 42 del Código de Tránsito",
+   "correcta": 2,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 22,
+   "pregunta": "En las vías, cuál es la finalidad si las marcas de pavimento son del tipo central discontinua y de color amarillo:",
+   "opciones": [
+    "Separa vías en carriles bidireccionales, en los que está permitido cruzar al otro carril para adelantar.",
+    "Separa vías en carriles bidireccionales, en los que no está permitido cruzar al otro carril para adelantar.",
+    "Separa vías en dos carriles del mismo sentido.",
+    "a y b son correctas."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Numeral 3.5.7.1.3 del Manual de dispositivos y Control de Tránsito.",
+   "correcta": 0,
+   "tema": "Semáforos y marcas viales"
+  },
+  {
+   "id": 23,
+   "pregunta": "Los semáforos de acuerdo a su objetivo se clasifican en:",
+   "opciones": [
+    "Vehiculares y/o peatonales",
+    "Vehiculares y/o peatonales y/o especiales",
+    "Especiales"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 48 del Código de Tránsito",
+   "correcta": 1,
+   "tema": "Semáforos y marcas viales"
+  },
+  {
+   "id": 24,
+   "pregunta": "En una vía, los colores del semáforo son:",
+   "opciones": [
+    "Rojo, Amarillo y Verde.",
+    "Verde, Amarillo y Anaranjado.",
+    "Verde, Rosado y Anaranjado."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 49 del Código de Tránsito",
+   "correcta": 0,
+   "tema": "Semáforos y marcas viales"
+  },
+  {
+   "id": 25,
+   "pregunta": "En una vía, los colores del semáforo están ubicados de la siguiente forma:",
+   "opciones": [
+    "Horizontalmente en el siguiente orden: Arriba el Rojo, en el medio Amarillo y en la parte inferior Verde.",
+    "Horizontalmente en el siguiente orden: Rojo, Amarillo y Verde.",
+    "Horizontalmente en el siguiente orden: Arriba el Verde, al medio Amarillo y en la parte inferior Rojo.",
+    "a y b son correctas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 51 del Código de Tránsito",
+   "correcta": 3,
+   "tema": "Semáforos y marcas viales"
+  },
+  {
+   "id": 26,
+   "pregunta": "El color del semáforo ámbar tiene el siguiente significado",
+   "opciones": [
+    "Es una señal que indica prevención y los vehículos que la enfrentan deben avanzar",
+    "Los vehículos que enfrenten esta señal deben detenerse antes de entrar a la intersección.",
+    "Los vehículos que han sido sorprendidos tan próximos al cruce de la intersección que ya no pueden detenerse con suficiente seguridad, deben continuar con precaución",
+    "b y c son correctas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 51 del Código de Tránsito",
+   "correcta": 3,
+   "tema": "Semáforos y marcas viales"
+  },
+  {
+   "id": 27,
+   "pregunta": "El color del semáforo rojo tiene el siguiente significado",
+   "opciones": [
+    "Los vehículos que enfrenten esta señal deben detenerse después de la línea de parada y antes del crucero peatonal",
+    "Indica prevención",
+    "Si no hay crucero peatonal, los vehículos deben detenerse antes de llegar a la intersección",
+    "Los vehículos pueden detenerse encima del crucero peatonal"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 49 del Código de Tránsito",
+   "correcta": 2,
+   "tema": "Semáforos y marcas viales"
+  },
+  {
+   "id": 28,
+   "pregunta": "Señale la respuesta correcta respecto a los cruces a nivel con vías férreas",
+   "opciones": [
+    "Los vehículos que transitan por la vía férrea tienen preferencia de paso",
+    "Los que transitan por la vía que cruza la vía férrea tienen preferencia de paso",
+    "Los vehículos pueden cruzar por lugares distintos a los cruces a nivel establecidos",
+    "b y c son correctas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Articulo 52 del Código de Tránsito",
+   "correcta": 0,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 29,
+   "pregunta": "Ante la señal de color rojo del semáforo y la indicación del efectivo de la PNP asignado al control del tránsito de continuar la marcha, corresponde:",
+   "opciones": [
+    "Detenerse hasta que cambie a luz verde",
+    "Continuar la marcha",
+    "Verificar si existe otra señal vertical que indique PARE, si es así, corresponde detenerse",
+    "Todas son correctas."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículos 38, 57 y 82º del Código de Tránsito",
+   "correcta": 1,
+   "tema": "Semáforos y marcas viales"
+  },
+  {
+   "id": 30,
+   "pregunta": "Las señales luminosas o semáforos se imponen o prevalecen sobre",
+   "opciones": [
+    "Las indicaciones del efectivo de la PNP asignado al control del Tránsito",
+    "Las señales horizontales",
+    "Las señales verticales",
+    "b y c son correctas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 57º del Código de Tránsito",
+   "correcta": 3,
+   "tema": "Semáforos y marcas viales"
+  },
+  {
+   "id": 31,
+   "pregunta": "Tramitar y obtener el duplicado de una licencia de conducir que se encuentre cancelada causará:",
+   "opciones": [
+    "La suspensión de la licencia de conducir por un (1) año.",
+    "La suspensión de la licencia de conducir por tres (3) años",
+    "La inhabilitación definitiva del conductor",
+    "La inhabilitación por tres (3) años del conductor"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 317 del Código de Tránsito y el código M.32 del Cuadro de Tipificación, Multas y Medidas Preventivas aplicables a las Infracciones al Tránsito Terrestre del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 32,
+   "pregunta": "La infracción por conducir un vehículo automotor sin licencia de conducir está sancionada con una multa de 50% UIT y sanción no pecuniaria de",
+   "opciones": [
+    "Inhabilitación para obtener licencia de conducir por 3 años",
+    "Cancelación de licencia de conducir",
+    "Inhabilitación para obtener licencia de conducir por 2 años",
+    "Inhabilitación definitiva para obtener una licencia de conducir."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Según el código M.3 del Cuadro de Tipificación, Multas y Medidas Preventivas aplicables a las Infracciones al Tránsito Terrestre del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 33,
+   "pregunta": "Aumentar la velocidad cuando es alcanzado por otro vehículo que tiene la intención de sobrepasarlo o adelantarlo es una falta",
+   "opciones": [
+    "Leve",
+    "Grave",
+    "Muy Grave",
+    "No se encuentra tipificado como infracción"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Según el código G.39 del Cuadro de Tipificación, Multas y Medidas Preventivas aplicables a las Infracciones al Tránsito Terrestre del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 34,
+   "pregunta": "No respetar los límites máximos o mínimos de velocidad establecidos es una falta:",
+   "opciones": [
+    "Leve",
+    "Grave",
+    "Muy Grave",
+    "No se encuentra tipificado como infracción"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Código M.20 del Cuadro de Tipificación, Multas y Medidas Preventivas aplicables a las Infracciones al Tránsito Terrestre del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 35,
+   "pregunta": "Los conductores de vehículos que circulan de noche en las vías públicas urbanas, ¿Con qué luces deben circular?",
+   "opciones": [
+    "Bajas.",
+    "Altas.",
+    "Ninguna de las anteriores.",
+    "Con las luces altas en las intersecciones y las luces bajas en las avenidas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Literal a) del artículo 153º del Código de Tránsito",
+   "correcta": 0,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 36,
+   "pregunta": "En caso de accidente, la póliza del Seguro Obligatorio de Accidentes de Tránsito cubre los gastos médicos de",
+   "opciones": [
+    "Máximo cinco personas",
+    "A la tripulación y pasajeros ocupantes y terceros no ocupantes de un vehículo automotor que se vieron afectados",
+    "Sólo al número de ocupantes del vehículo",
+    "a y b son correctas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 286º del Código de Tránsito",
+   "correcta": 1,
+   "tema": "Emergencias y mecánica"
+  },
+  {
+   "id": 37,
+   "pregunta": "Señale la respuesta correcta respecto a la circulación de un vehículo sin SOAT o CAT",
+   "opciones": [
+    "Constituye una falta muy grave",
+    "Constituye una falta grave",
+    "Puede imponerse, además de la papeleta de infracción, una medida preventiva de retención del vehículo.",
+    "a y c son correctas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 287º del Código de Tránsito y el código M.28 del Cuadro de Tipificación, Multas y Medidas Preventivas aplicables a las Infracciones al Tránsito Terrestre del Código de Tránsito",
+   "correcta": 3,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 38,
+   "pregunta": "Según el Código de Tránsito, los conductores de vehículos, deben dar preferencia de paso a",
+   "opciones": [
+    "Los vehículos de emergencia y vehículos oficiales cuando éstos emitan las señales audibles",
+    "A los usuarios que circulan por la vía preferencial.",
+    "El reglamento no regula la preferencia de paso",
+    "Sola la c es incorrecta"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículos 129º, 176º y 177º del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 39,
+   "pregunta": "Si conduciendo en la vía pública te aproximas a un vehículo de transporte escolar que se encuentra detenido recogiendo o dejando escolares ¿Cuál sería la acción a seguir?",
+   "opciones": [
+    "Detener el vehículo y no continuar la marcha hasta que haya culminado el ascenso o descenso de los escolares",
+    "Adelantar por el lado izquierdo",
+    "Tocar el claxon con precaución",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 208º del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 40,
+   "pregunta": "¿Qué significa un triángulo rojo de seguridad colocado en la calzada?",
+   "opciones": [
+    "La presencia de un vehículo inmovilizado en la vía pública por alguna emergencia",
+    "Zonas de obras por reparación en la calzada",
+    "Que el vehículo que la enfrenta debe detenerse",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 225º del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Emergencias y mecánica"
+  },
+  {
+   "id": 41,
+   "pregunta": "La tramitación y obtención del duplicado de una Licencia de Conducir que ha sido objeto de suspensión, causara una suspensión del ______ en que se encontraba suspendida.",
+   "opciones": [
+    "Doble de tiempo",
+    "Triple de tiempo",
+    "Ambas son correctas",
+    "No se encuentra regulado"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 317 del Código de Tránsito y el código M.32 del Cuadro de Tipificación, Multas y Medidas Preventivas aplicables a las Infracciones al Tránsito Terrestre del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 42,
+   "pregunta": "Las luces intermitentes de emergencia del vehículo deben utilizarse ______",
+   "opciones": [
+    "Para girar en las intersecciones y para advertir los cambios de carril",
+    "Para indicar la detención, parada o estacionamiento en zona peligrosa o la ejecución de maniobras riesgosas",
+    "Cuando se cambia de luz alta a luz baja",
+    "En cada intersección"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 153º del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 43,
+   "pregunta": "Las vías de doble sentido tienen prioridad de paso en las intersecciones, respecto a las vías de un solo sentido de igual clasificación",
+   "opciones": [
+    "No",
+    "Si",
+    "Depende de la intersección",
+    "No se encuentra regulado en el reglamento"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 125º del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 44,
+   "pregunta": "¿Qué otra denominación tienen las señales \"Prohibitivas o restrictivas?",
+   "opciones": [
+    "Reguladoras",
+    "Preventivas",
+    "Informativas",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 42º del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 45,
+   "pregunta": "Está prohibido estacionar frente a entradas de garajes, a la salida de una vía privada, en las curvas, puentes túneles, zonas estrechas de la vía y",
+   "opciones": [
+    "En cualquier lugar que afecte la seguridad, visibilidad o fluidez del tránsito o impida observar la señalización",
+    "Dentro de una intersección;",
+    "Frente a recintos militares y policiales",
+    "Todas son correctas."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 215º del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 46,
+   "pregunta": "¿Qué señal debe utilizar el conductor para disminuir la velocidad del vehículo cuando está en marcha?",
+   "opciones": [
+    "Luces intermitentes, como regla general",
+    "Antebrazo izquierdo y mano extendidos hacia abajo fuera del vehículo, en caso de fuerza mayor",
+    "Luces intermitentes o antebrazo izquierdo y mano extendidos hacia abajo fuera del vehículo, indistintamente.",
+    "a y b son correctas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 202º del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 47,
+   "pregunta": "Los vehículos que hayan sufrido un desperfecto o que por un accidente resulten dañados o destruidos, no deben permanecer en la vía pública, entorpeciendo el tránsito, deben ser retirados por el conductor:",
+   "opciones": [
+    "A la brevedad posible, caso contrario serán retirados, por disposición de la autoridad competente, por cuenta del propietario",
+    "En un tiempo de hasta 12 horas.",
+    "Con un plazo máximo de hasta 24 horas",
+    "En un plazo de 18 horas."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 278º del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Emergencias y mecánica"
+  },
+  {
+   "id": 48,
+   "pregunta": "De dos vehículos que se aproximen simultáneamente a una intersección no regulada, procedentes de dos vías diferentes, ¿Quién tiene preferencia de paso?",
+   "opciones": [
+    "Cualquiera de los dos",
+    "El que se aproxime por la derecha del otro",
+    "El que se aproxime por la izquierda del otro",
+    "El que primero toca el claxon"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 178º del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 49,
+   "pregunta": "En una intersección no regulada tiene preferencia de paso:",
+   "opciones": [
+    "El vehículo que ingresó primero a la intersección",
+    "El vehículo que toque la bocina primero",
+    "El vehículo que haga cambio de luces primero",
+    "Cualquiera de los dos"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 179º del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 50,
+   "pregunta": "En una Rotonda tiene prioridad de paso, el vehículo que",
+   "opciones": [
+    "Circula fuera de ella",
+    "Circula por ella",
+    "Intenta ingresar a la rotonda",
+    "El que toca el claxon."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 181º del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 51,
+   "pregunta": "Las señales Reguladoras, ¿Qué significan para los usuarios de las vías?",
+   "opciones": [
+    "Información de guía para su desplazamiento",
+    "Los peligros existentes en la vía",
+    "Las prohibiciones o restricciones, en su utilización",
+    "Ninguna de los anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 42º del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 52,
+   "pregunta": "El sobrepaso o adelantamiento de un vehículo en movimiento, se efectúa, salvo excepciones, por la ______ retornando el vehículo después de la maniobra a su carril original",
+   "opciones": [
+    "Derecha",
+    "Izquierda",
+    "Berma",
+    "Por la derecha o izquierda"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 125º del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 53,
+   "pregunta": "Si un conductor está tomando medicamentos y por ello, siente cansancio, o sueño ¿qué debe hacer?",
+   "opciones": [
+    "Manejar normalmente",
+    "Manejar despacio",
+    "Abstenerse de manejar",
+    "Manejar con un copiloto"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 89º del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 54,
+   "pregunta": "Son documentos que deben portarse obligatoriamente, durante la conducción del vehículo, y exhibirse cuando la autoridad competente lo solicite:",
+   "opciones": [
+    "D.N.I, SOAT o CAT - según corresponda-, y tarjeta de identificación vehicular",
+    "Certificado de Inspección Técnica Vehicular vigente, licencias de conducir vigente",
+    "Contrato de compraventa del vehículo",
+    "Solo la c) es incorrecta."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 91º del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 55,
+   "pregunta": "El conductor de un vehículo que es alcanzado por otro, que hizo conocer su Intención de adelantarlo o sobrepasarlo ¿Qué debe hacer?",
+   "opciones": [
+    "Mantener su posición y no aumentar su velocidad, hasta que el otro vehículo haya finalizado la maniobra.",
+    "Detenerse, para facilitar el adelantamiento",
+    "Aumentar la velocidad para facilitar la maniobra",
+    "Estacionarse en el lado derecho de la vía"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 170 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 56,
+   "pregunta": "Las señales preventivas tienen por finalidad",
+   "opciones": [
+    "Advertir",
+    "Indicar",
+    "Guiar",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 42 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 57,
+   "pregunta": "El peatón tiene derecho de paso",
+   "opciones": [
+    "Sobre cualquier vehículo en las intersecciones de las calles no señalizadas con dispositivos de control o por la PNP",
+    "Respecto a los vehículos que cruzan la acera para ingresar o salir de áreas de estacionamiento.",
+    "a y b son correctas",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículos 63 y 65 del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 58,
+   "pregunta": "Responder verdadero o falso respecto de lo siguiente: \"El conductor de un vehículo debe dar preferencia de paso a los peatones que estén concluyendo el cruce en las intersecciones reguladas\"",
+   "opciones": [
+    "Verdadero",
+    "Falso",
+    "Depende del tipo de vehículo",
+    "No se encuentra regulado en el reglamento"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 186 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 59,
+   "pregunta": "Brazo y antebrazo izquierdo y mano extendidos hacia fuera del vehículo horizontalmente es la señal reglamentaria que debe hacer el conductor, en casos de fuerza mayor, para voltear",
+   "opciones": [
+    "A la derecha",
+    "A la izquierda",
+    "En U.",
+    "Para adelantar"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 199 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 60,
+   "pregunta": "¿Qué acción debe efectuar el conductor que se aproxime a otro vehículo que circula en sentido contrario?",
+   "opciones": [
+    "Seguir su marcha con normalidad",
+    "Reducir la velocidad",
+    "Aumentar la velocidad",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 161 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 61,
+   "pregunta": "El uso de la luz ______, es obligatorio en carreteras",
+   "opciones": [
+    "Baja",
+    "Alta",
+    "De posición",
+    "De emergencia"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 153 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 62,
+   "pregunta": "Deben usarse para indicar la detención, parada o estacionamiento en Zonas peligrosas",
+   "opciones": [
+    "Las luces de Posición",
+    "Las luces Direccionales",
+    "Las luces Intermitentes",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 153 del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 63,
+   "pregunta": "En los tramos de una vía con pendiente pronunciada que permita la circulación de un solo vehículo, el vehículo que asciende respecto al vehículo que desciende",
+   "opciones": [
+    "No tiene preferencia de paso.",
+    "Tiene preferencia de paso.",
+    "Debe detenerse",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 187 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 64,
+   "pregunta": "La detención de la marcha de un vehículo en caso de emergencia, implica que el conductor hará uso de ______, y antes de reiniciar la marcha, deberá cerciorarse que puede hacerlo sin riesgo.",
+   "opciones": [
+    "Las luces de posición",
+    "Las luces intermitentes",
+    "Las luces de freno",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 202 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Emergencias y mecánica"
+  },
+  {
+   "id": 65,
+   "pregunta": "¿Cuál de las siguientes alternativas corresponde asumir al conductor de un vehículo que llega a una vía preferencial?",
+   "opciones": [
+    "Tiene derecho de paso para su incorporación a la vía preferencial",
+    "Debe ceder el paso e incorporarse cuando la vía esté despejada.",
+    "Debe mantener su velocidad.",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 177 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 66,
+   "pregunta": "Al cambiar de dirección, un conductor debe:",
+   "opciones": [
+    "Señalizar toda la maniobra.",
+    "Ceder el derecho de paso a los demás vehículos y a los peatones",
+    "a y b son correctas.",
+    "Solo la b) es correcta"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículos 195 y 196 del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 67,
+   "pregunta": "¿Se puede conducir un vehículo con el motor en punto neutro?",
+   "opciones": [
+    "Algunas veces",
+    "No, está prohibido",
+    "Si, está permitido",
+    "No se encuentra regulado en el reglamento"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 132 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 68,
+   "pregunta": "Según el Reglamento Nacional de Tránsito, en los cruces de ferrocarril a nivel sin barreras ni semáforos: El conductor del vehículo debe asegurarse que no se aproxime un tren y la velocidad precautoria debe ser:",
+   "opciones": [
+    "Mayor a 70 Km/h",
+    "Menor o igual a 20 Km/h",
+    "Mayor o igual a 50Km/h",
+    "60 Km/h."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 164 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 69,
+   "pregunta": "Para girar a la izquierda, en caso de un imprevisto, debe hacerse la siguiente señal:",
+   "opciones": [
+    "Brazo, antebrazo izquierdo y mano extendidos horizontalmente hacia afuera del vehículo",
+    "Antebrazo izquierdo y mano extendidos hacia arriba fuera del vehículo, haciendo ángulo recto con el brazo.",
+    "Brazo, antebrazo derecho y mano extendidos hacia afuera del vehículo.",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 199 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 70,
+   "pregunta": "Antebrazo izquierdo y mano extendidos hacia arriba fuera del vehículo, haciendo un ángulo recto con el brazo, significa que el vehículo",
+   "opciones": [
+    "Volteará a la izquierda",
+    "Volteará a la derecha",
+    "Disminuirá la velocidad",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 199 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 71,
+   "pregunta": "La señal reguladora de \"PARE\" tiene la forma de un:",
+   "opciones": [
+    "Octágono",
+    "Circulo",
+    "Hexágono",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 43 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 72,
+   "pregunta": "Para girar a la derecha, en caso de un imprevisto, el conductor debe hacer la siguiente señal:",
+   "opciones": [
+    "Brazo, antebrazo izquierdo y mano extendidos hacia afuera del vehículo.",
+    "Antebrazo izquierdo y mano extendidos hacia arriba fuera del vehículo, formando un ángulo recto con el brazo.",
+    "Brazo, antebrazo derecho y mano extendidos hacia afuera del vehículo.",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 199 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 73,
+   "pregunta": "A cuál de las alternativas corresponde la definición: “ Es la vía fuera del ámbito Urbano, destinada a la circulación de vehículos y eventualmente peatones y animales”",
+   "opciones": [
+    "Camino",
+    "Carretera",
+    "Berma",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 2 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 74,
+   "pregunta": "En las intersecciones semaforizada o controladas por efectivos de la PNP o por señales oficiales",
+   "opciones": [
+    "El peatón tiene derecho de paso respecto a los vehículos que giren a la derecha o a la izquierda, con la luz verde",
+    "El vehículo siempre tiene derecho de paso.",
+    "a y b son correctas",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 64 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 75,
+   "pregunta": "Cuál de las alternativas corresponde la definición: “Es el área común de calzadas que se cruzan o convergen”.",
+   "opciones": [
+    "Intersección",
+    "Calle.",
+    "Cruce a nivel",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 2 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 76,
+   "pregunta": "En caso de accidente de tránsito con daños personales a terceros, la Policía Nacional del Perú retendrá la licencia de conducir del conductor por el plazo máximo de ______, a fin de determinar la inobservancia de las normas de tránsito.",
+   "opciones": [
+    "48 horas",
+    "72 horas",
+    "24 horas",
+    "7 días"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 277 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 77,
+   "pregunta": "Corresponde la retención de la licencia de conducir cuando",
+   "opciones": [
+    "En caso de accidente de tránsito con daños personales a terceros.",
+    "Cuando el conductor haya llegado al tope máximo de doscientos (200) o más puntos firmes",
+    "Por la comisión de infracción sobre la que deba recaer la sanción de suspensión, cancelación definitiva e inhabilitación del titular de la Licencia de Conducir.",
+    "a y c son correctas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 299 del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 78,
+   "pregunta": "Respecto a las medidas preventivas establecidas en el T.U.O de Tránsito marque la respuesta correcta",
+   "opciones": [
+    "Tiene como objeto salvaguardar la seguridad y la vida de los usuarios de la vía",
+    "Es una medida impuesta junto con la papeleta de tránsito, cuando corresponda",
+    "La retención de la licencia de conducir y el internamiento del vehículo son medidas preventivas",
+    "Todas son correctas."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículos 298 y 299 del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 79,
+   "pregunta": "¿Cómo se denomina la medida preventiva, mediante el cual un vehículo es retirado de su ubicación en caso constituya un peligro o un obstáculo para el tránsito y la seguridad pública?",
+   "opciones": [
+    "Retención del vehículo",
+    "Remoción del vehículo",
+    "Internamiento del vehículo",
+    "Traslado del vehículo hacia el domicilio del propietario"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 299 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 80,
+   "pregunta": "Es el acto de inmovilización del vehículo en la Comisaría de la jurisdicción dispuesto por la Policía Nacional del Perú",
+   "opciones": [
+    "Retención del vehículo",
+    "Remoción del vehículo",
+    "Internamiento del vehículo",
+    "Traslado del vehículo hacia el domicilio del propietario"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 299 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 81,
+   "pregunta": "La medida preventiva de retención del vehículo se aplica por un plazo máximo de",
+   "opciones": [
+    "12 horas",
+    "24 horas",
+    "48 horas",
+    "36 horas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 299 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 82,
+   "pregunta": "La medida preventiva de internamiento del vehículo se aplica:",
+   "opciones": [
+    "Por la comisión de una infracción sobre la que expresamente recaiga esta medida en el Cuadro de Tipificación, Sanciones y Medidas Preventivas aplicables a las Infracciones al Tránsito Terrestre.",
+    "Cuando el conductor se fuga abandonando el vehículo.",
+    "Cuando no se hayan superado las faltas o deficiencias que motivaron la medida preventiva de retención del vehículo dentro del plazo máximo de veinticuatro (24) horas.",
+    "Todas las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 299 del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 83,
+   "pregunta": "La medida preventiva de internamiento de un vehículo en el depósito vehicular culmina cuando:",
+   "opciones": [
+    "Se subsane o se supere la deficiencia que la motivó, cuando corresponda.",
+    "Cuando se cancele la multa en los casos que de acuerdo con la norma, la sanción a imponer así lo prevea.",
+    "Se pague los derechos por permanencia en el depósito vehicular y remolque del vehículo.",
+    "Todas las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 301 del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 84,
+   "pregunta": "El conductor será sancionado con la suspensión de su licencia de conducir por ______, si acumula 100 puntos en un período de 24 meses, contados a partir de la fecha en que quedó firme en sede administrativa, la sanción vigente más antigua",
+   "opciones": [
+    "12 meses",
+    "6 meses",
+    "24 meses",
+    "18 meses"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 313 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 85,
+   "pregunta": "Las infracciones leves que se encuentran tipificadas en el Texto Único Ordenado del Reglamento Nacional de Tránsito, cuántos puntos generan:",
+   "opciones": [
+    "De 1 a 40 puntos",
+    "De 1 a 20 puntos",
+    "De 1 a 15 puntos",
+    "De 1 a 25 puntos"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 313 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 86,
+   "pregunta": "Las infracciones graves que se encuentran tipificadas en el Texto Único Ordenado del Reglamento Nacional de Tránsito, cuántos puntos generan:",
+   "opciones": [
+    "De 20 a 50 puntos",
+    "De 16 a 50 puntos",
+    "De 15 a 30 puntos",
+    "De 1 a 20 puntos"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 313 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 87,
+   "pregunta": "Las infracciones muy graves que se encuentran tipificadas en el Texto Único Ordenado del Reglamento Nacional de Tránsito, generan de:",
+   "opciones": [
+    "De 20 a 50 puntos",
+    "De 1 a 30 puntos",
+    "De 50 a 100 puntos",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 313 del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 88,
+   "pregunta": "Los puntos generados por cada infracción tendrán una vigencia de ______, contados desde la fecha en que quede firme la sanción en sede administrativa.",
+   "opciones": [
+    "12 meses",
+    "24 meses",
+    "36 meses",
+    "48 meses"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 313 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 89,
+   "pregunta": "El Texto Único Ordenado del Reglamento Nacional de Tránsito regula",
+   "opciones": [
+    "El uso de las vías privadas terrestres, en cuanto se relacionan con el tránsito",
+    "El uso de las vías públicas terrestres, en cuanto se relacionan con el tránsito",
+    "El uso de las vías públicas y privadas, en cuanto se relacionan con el tránsito",
+    "El servicio de transporte terrestre de personas y mercancías en los diferentes ámbitos."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 1 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 90,
+   "pregunta": "Es parte de la vía destinada al uso de peatones:",
+   "opciones": [
+    "Berma",
+    "Calzada",
+    "Acera",
+    "Cuneta"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 2 del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 91,
+   "pregunta": "es parte de la vía destinada a la circulación de vehículos y eventualmente al cruce de peatones y animales",
+   "opciones": [
+    "Berma",
+    "Calzada",
+    "Acera",
+    "Cuneta"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 2 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 92,
+   "pregunta": "Es parte de una carretera o camino contigua a la calzada no habilitada para la circulación de vehículo.",
+   "opciones": [
+    "Berma",
+    "Calzada",
+    "Acera",
+    "Cuneta"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 2 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 93,
+   "pregunta": "Es una Zanja al lado del camino o carretera destinada a recibir aguas pluviales",
+   "opciones": [
+    "Berma",
+    "Calzada",
+    "Acera",
+    "Cuneta"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 2 del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 94,
+   "pregunta": "Se entiende por carril a la:",
+   "opciones": [
+    "Parte de la vía destinada a la circulación de los vehículos y eventualmente al cruce de los peatones",
+    "Parte de la calzada destinada al tránsito de una fila de vehículos.",
+    "Vía rural destinada a la circulación de vehículos, peatones y animales",
+    "Parte de una carretera o camino contigua a la calzada"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 2 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 95,
+   "pregunta": "Se entiende por carretera a la:",
+   "opciones": [
+    "Vías principales que se encuentran dentro del ámbito urbano destinadas a la circulación de vehículos.",
+    "Vía fuera del ámbito urbano, destinada a la circulación de vehículos.",
+    "Vías urbanas.",
+    "todas las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 2 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 96,
+   "pregunta": "Se entiende por línea de parada a la:",
+   "opciones": [
+    "Línea transversal marcada en la calzada antes de la intersección que indica al conductor el límite para detener el vehículo acatando la señal correspondiente.",
+    "Líneas que se encuentran en los lugares del estacionamiento",
+    "Líneas que los vehículos utilizan para embarcar y desembarcar pasajeros",
+    "todas las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 2 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Semáforos y marcas viales"
+  },
+  {
+   "id": 97,
+   "pregunta": "Se define como zona rígida al:",
+   "opciones": [
+    "Área donde se prohíbe la circulación de vehículos",
+    "Área donde se prohíbe la circulación de peatones",
+    "Área de la vía en la que se prohíbe el estacionamiento de vehículos las 24 horas del día.",
+    "Todas las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 2 del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 98,
+   "pregunta": "¿Cuál es la autoridad competente para aplicar las sanciones por acumulación de puntos en el ámbito urbano?",
+   "opciones": [
+    "Ministerio de Transportes y Comunicaciones",
+    "Policía Nacional del Perú",
+    "SUTRAN",
+    "Municipalidades Provinciales"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 5 del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 99,
+   "pregunta": "¿Cuál es la autoridad que garantiza y controla la libre circulación en las vías públicas del territorio nacional?",
+   "opciones": [
+    "Los inspectores de transportes de la SUTRAN",
+    "Los inspectores de transportes de las Municipalidades Provinciales",
+    "La Policía Nacional del Perú",
+    "Las Municipalidades distritales"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 7 del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 100,
+   "pregunta": "Son elementos de la vía:",
+   "opciones": [
+    "La calzada, la acera y la berma",
+    "La cuneta y el estacionamiento",
+    "El separador central, el jardín y el equipamiento de servicios necesarios para su utilización.",
+    "todas las anteriores"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 9 del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 101,
+   "pregunta": "Está prohibido en la vía:",
+   "opciones": [
+    "Ejercer el comercio ambulatorio o estacionario.",
+    "Destinar las calzadas a otro uso que no sea el tránsito.",
+    "Recoger o dejar pasajeros en lugares no autorizados.",
+    "Todas las anteriores."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 24 del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 102,
+   "pregunta": "¿Cuál es la señal que tienen por finalidad guiar a los usuarios, proporcionándoles indicaciones que puedan necesitar durante su desplazamiento por la vía?",
+   "opciones": [
+    "Reglamentación",
+    "Advertencia",
+    "Información",
+    "Ninguna de las anteriores."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 42 del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 103,
+   "pregunta": "______ tienen, por lo general, forma rectangular, con su mayor dimensión horizontal.",
+   "opciones": [
+    "Las señales reguladoras",
+    "Las señales preventivas",
+    "Las señales informativas",
+    "Ninguna de las anteriores."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 43 del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Señales de tránsito"
+  },
+  {
+   "id": 104,
+   "pregunta": "La posición de frente ejecutada por el efectivo de la Policía Nacional del Perú, asignado al control de tránsito significa:",
+   "opciones": [
+    "Obligación de detenerse de quien así lo enfrente.",
+    "Continuar la marcha por el carril izquierdo de la calzada.",
+    "Continuar la marcha.",
+    "Ninguna de las anteriores."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 58 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Circulación y preferencia de paso"
+  },
+  {
+   "id": 105,
+   "pregunta": "Las sanciones pecuniarias impuestas por la comisión de infracciones de tránsito pueden ser inscritas en las Centrales Privadas de Información de Riesgos, en los siguientes casos:",
+   "opciones": [
+    "Cuando no se paguen en el plazo establecido desde que la resolución de sanción adquirió firmeza",
+    "Cuando la sanción sea firme, es decir, no haya sido impugnada por el conductor infractor",
+    "Cuando no se paguen al día siguiente a partir del cual la resolución de sanción adquirió firmeza",
+    "a y b"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 343 del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 106,
+   "pregunta": "En zonas urbanas, el límite máximo de velocidad en calles y jirones es de",
+   "opciones": [
+    "30km/h",
+    "40 km/h",
+    "60 km/h",
+    "80 km/h"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 162 del Código de Tránsito.",
+   "correcta": 1,
+   "fuera": true,
+   "aviso": "Pregunta desactualizada. El balotario marca 40 km/h, pero desde julio de 2022 el límite en calles y jirones es 30 km/h (D.S. 025-2021-MTC).",
+   "tema": "Velocidad"
+  },
+  {
+   "id": 107,
+   "pregunta": "En zonas urbanas, el límite máximo de velocidad en avenidas es de",
+   "opciones": [
+    "30km/h",
+    "40 km/h",
+    "60 km/h",
+    "80 km/h"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 162 del Código de Tránsito.",
+   "correcta": 2,
+   "fuera": true,
+   "aviso": "Pregunta desactualizada. El balotario marca 60 km/h, pero desde julio de 2022 el límite en avenidas es 50 km/h (D.S. 025-2021-MTC).",
+   "tema": "Velocidad"
+  },
+  {
+   "id": 108,
+   "pregunta": "En zonas urbanas, el límite máximo de velocidad en vías expresas es de",
+   "opciones": [
+    "30km/h",
+    "40 km/h",
+    "60 km/h",
+    "80 km/h"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 162 del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 109,
+   "pregunta": "En zonas urbanas, el límite máximo de velocidad en zona escolar es de",
+   "opciones": [
+    "30km/h",
+    "40 km/h",
+    "60 km/h",
+    "80 km/h"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 162 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 110,
+   "pregunta": "En zonas urbanas, el límite máximo de velocidad en zona de hospital es de",
+   "opciones": [
+    "30km/h",
+    "40 km/h",
+    "60 km/h",
+    "80 km/h"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 162 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 111,
+   "pregunta": "En carreteras, el límite máximo de velocidad para automóviles, camionetas y motocicletas es de:",
+   "opciones": [
+    "100km/h",
+    "120 km/h",
+    "60 km/h",
+    "80 km/h"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 162 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 112,
+   "pregunta": "En caminos rurales, el límite máximo de velocidad es de",
+   "opciones": [
+    "30km/h",
+    "40 km/h",
+    "60 km/h",
+    "80 km/h"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 162 del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 113,
+   "pregunta": "En las intersecciones urbanas no semaforizadas, el límite máximo de velocidad es de",
+   "opciones": [
+    "30km/h",
+    "40 km/h",
+    "60 km/h",
+    "80 km/h"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 164 del Código de Tránsito.",
+   "correcta": 0,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 114,
+   "pregunta": "El límite mínimo de velocidad en zona urbana y carreteras es de:",
+   "opciones": [
+    "30km/h",
+    "La mitad del máximo fijado para cada tipo de vía",
+    "20 km/h",
+    "15 km/h"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Artículo 162 del Código de Tránsito.",
+   "correcta": 1,
+   "tema": "Velocidad"
+  },
+  {
+   "id": 115,
+   "pregunta": "La sanción por conducir con presencia de alcohol en la sangre en proporción mayor a lo previsto en el Código Penal, o bajo los efectos de estupefacientes, narcóticos y/o alucinógenos comprobado con el examen respectivo o por negarse al mismo y que haya participado en un accidente de tránsito es:",
+   "opciones": [
+    "Inhabilitación para obtener una licencia de conducir por 3 años",
+    "Cancelación de licencia de conducir e inhabilitación definitiva para obtener una licencia de conducir",
+    "Multa de 100 % de la UIT (S/. 4,050.00)",
+    "b y c son correctas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Anexo I del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 116,
+   "pregunta": "La sanción por conducir con presencia de alcohol en la sangre en proporción mayor a lo previsto en el Código Penal, bajo los efectos de estupefacientes, narcóticos y/o alucinógenos comprobada con el examen respectivo o por negarse al mismo es:",
+   "opciones": [
+    "Inhabilitación para obtener una licencia de conducir por 3 años",
+    "Suspensión de la licencia de conducir por 1 año y multa de 50 % de la UIT (S/. 2,025.00)",
+    "Suspensión de la licencia de conducir por 3 años y multa de 50 % de la UIT (S/. 2,025.00)",
+    "Ninguna es correcta"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Anexo I del Código de Tránsito.",
+   "correcta": 2,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 117,
+   "pregunta": "La sanción por conducir un vehículo automotor sin tener licencia de conducir o permiso provisional es:",
+   "opciones": [
+    "Inhabilitación para obtener una licencia de conducir por 3 años",
+    "Multa de 50 % de la UIT (S/. 2,025.00)",
+    "Inhabilitación para obtener una licencia de conducir por 1 año y multa del 50 % de la UIT (S/. 2,025.00)",
+    "a y b"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Anexo I del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 118,
+   "pregunta": "La sanción por conducir vehículos estando la licencia de conducir retenida, suspendida o estando inhabilitado para obtener licencia de conducir es:",
+   "opciones": [
+    "Suspensión de la licencia de conducir por 3 años, si ésta estuviese retenida y cancelación definitiva de la licencia de conducir, si la licencia estuviere suspendida.",
+    "Suspensión de la licencia de conducir por 1 año, si ésta estuviese retenida y multa de 50 % de la UIT (S/. 2,025.00)",
+    "Multa de 100 % de la UIT (S/. 4,050.00)",
+    "a y c son correctas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Anexo I del Código de Tránsito.",
+   "correcta": 3,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 119,
+   "pregunta": "Las inspecciones técnicas vehiculares se realizan según el ______ dígito de la placa única nacional de rodaje",
+   "opciones": [
+    "Primer",
+    "Último",
+    "Penúltimo",
+    "Primer y último."
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Articulo 8 del Reglamento Nacional de Inspecciones Técnicas Vehiculares",
+   "correcta": 1
+  },
+  {
+   "id": 120,
+   "pregunta": "Señale la respuesta correcta respecto a la frecuencia, antigüedad y vigencia de las inspecciones técnicas vehiculares",
+   "opciones": [
+    "Varia dependiendo la categoría del vehículo",
+    "La mayoría de vehículos deben pasar la inspección técnica a partir del noveno año de antigüedad",
+    "La vigencia del certificado de inspección técnica puede ser 6 o 12 meses dependiendo la categoría del vehículo",
+    "a y c son correctas"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Articulo 8 del Reglamento Nacional de Inspecciones Técnicas Vehiculares",
+   "correcta": 3
+  },
+  {
+   "id": 121,
+   "pregunta": "Las Inspecciones Técnicas Vehiculares se realizan de acuerdo a los siguientes factores",
+   "opciones": [
+    "Categoría de los vehículos",
+    "Función de los vehículos",
+    "Antigüedad de los vehículos",
+    "Todas las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Articulo 8 del Reglamento Nacional de Inspecciones Técnicas Vehiculares",
+   "correcta": 3
+  },
+  {
+   "id": 122,
+   "pregunta": "Una observación ______ en la inspección técnica vehicular, es aquella de carácter documentario y/o técnico que no exige una nueva inspección técnica vehicular, debiendo subsanarse las observaciones efectuadas antes de la siguiente Inspección Técnica Vehicular.",
+   "opciones": [
+    "Grave",
+    "Muy grave",
+    "Leve.",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Articulo 19 del Reglamento Nacional de Inspecciones Técnicas Vehiculares",
+   "correcta": 2
+  },
+  {
+   "id": 123,
+   "pregunta": "Una observación ______ en la inspección técnica vehicular, es aquella que ocasiona la desaprobación de la Inspección Técnica Vehicular, exigiendo su subsanación mediante una reinspección sobre las deficiencias consignadas dentro del plazo máximo de 30 días.",
+   "opciones": [
+    "Grave",
+    "Muy grave",
+    "Leve.",
+    "Ninguna de las anteriores."
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Articulo 20 del Reglamento Nacional de Inspecciones Técnicas Vehiculares",
+   "correcta": 0
+  },
+  {
+   "id": 124,
+   "pregunta": "Una observación ______, en la inspección técnica vehicular, es aquella que ocasionan la desaprobación de la Inspección Técnica Vehicular, debiéndose trasladar el vehículo al taller de mantenimiento mecánico, que determine el propietario o conductor, para la subsanación de la misma.",
+   "opciones": [
+    "Grave",
+    "Muy grave",
+    "Leve.",
+    "Ninguna de las anteriores."
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Articulo 21 del Reglamento Nacional de Inspecciones Técnicas Vehiculares",
+   "correcta": 1
+  },
+  {
+   "id": 125,
+   "pregunta": "¿A que se denomina Inspección Técnica Ordinaria?",
+   "opciones": [
+    "Es la que se exige para la inmatriculación.",
+    "Es la que debe cumplir todo vehículo que circula por las vías.",
+    "Ninguna de las anteriores",
+    "Sólo a) y b) son correctas"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Articulo 7 del Reglamento Nacional de Inspecciones Técnicas Vehiculares",
+   "correcta": 1
+  },
+  {
+   "id": 126,
+   "pregunta": "¿Por cuantos caracteres esta constituido el Número de Identificación Vehicular?",
+   "opciones": [
+    "13",
+    "15",
+    "16",
+    "17"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: El VIN esta constituido por 17 caracteres, según el artículo 12 del RNV",
+   "correcta": 3
+  },
+  {
+   "id": 127,
+   "pregunta": "El Reglamento Nacional de Vehículos, señala que el parachoques delantero y posterior:",
+   "opciones": [
+    "Puede contar con filos angulares cortantes",
+    "No debe exceder el ancho del vehículo",
+    "Puede o no exceder el ancho del vehículo",
+    "Puede exceder el ancho del vehículo pero sin filos angulares cortantes"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Artículo 14 del RNV señala que 7. Parachoques delantero sin filos angulares cortantes, ni que excedan el ancho del vehículo. 8. Parachoques posterior y/o dispositivo antiempotramiento sin filos angulares cortantes, ni que excedan el ancho del vehículo. Tratándose de dispositivo antiempotramiento se debe cumplir con los requisitos técnicos aprobados.",
+   "correcta": 1
+  },
+  {
+   "id": 128,
+   "pregunta": "¿Qué definición corresponde a luz alta en el Reglamento Nacional de Vehículos?",
+   "opciones": [
+    "Luz utilizada para alumbrar una mayor distancia de la vía por delante del vehículo, también denominada de carretera.",
+    "Luz utilizada para alumbrar una mayor distancia de la vía, también denominada luz complementaria.",
+    "Haz de luz abierto y de corto alcance ubicado en la parte delantera del vehículo para alumbrar la carretera en condiciones de neblina.",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Anexo II del RNV",
+   "correcta": 0
+  },
+  {
+   "id": 129,
+   "pregunta": "El Reglamento Nacional de Vehículos define a los frenos como:",
+   "opciones": [
+    "Conjunto de elementos del vehículo que permite reducir la velocidad, detener o asegurar la parada del vehículo.",
+    "Conjunto de elementos del vehículo que permite reducir la velocidad para detener el vehículo, sin que ello signifique asegurar la parada del vehículo.",
+    "Conjunto de elementos del vehículo que sirve solo para detener completamente el vehículo.",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Anexo II del RNV",
+   "correcta": 0
+  },
+  {
+   "id": 130,
+   "pregunta": "¿Cuáles son los códigos de identificación vehicular?",
+   "opciones": [
+    "Número de identificación vehicular, número de serie, número de motor.",
+    "Número de chasis, placa de rodaje, numero de motor.",
+    "VIN, número de chasis, placa de rodaje.",
+    "Solo número de chasis y VIN."
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Artículo 7 del RNV",
+   "correcta": 0
+  },
+  {
+   "id": 131,
+   "pregunta": "Todos los vehículos deben tener la configuración original de fábrica para el tránsito por el lado ______ de la vía.",
+   "opciones": [
+    "Izquierdo",
+    "Derecho",
+    "Derecho o izquierdo según su configuración de fábrica",
+    "ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Artículo 12 del RNV",
+   "correcta": 1
+  },
+  {
+   "id": 132,
+   "pregunta": "Los vehículos que circulan por las vías del SNTT, deben contar con carrocería diseñada para evitar salpicaduras de las ruedas y/o protegida por guardafangos",
+   "opciones": [
+    "Si.",
+    "No.",
+    "Depende del tamaño del vehículo.",
+    "No se encuentra regulado si debe contar o no."
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Artículo 12 del RNV: 5. Carrocería diseñada para evitar las salpicaduras de las ruedas y/o protegida por guardafangos o escarpines.",
+   "correcta": 0
+  },
+  {
+   "id": 133,
+   "pregunta": "Los vehículos podrán contar con accesorios (defensas especiales delanteras, barras antivuelco, parrillas de techo, alerones, spoilers, viseras, estribos, etc.) siempre y cuando estos tengan bordes ______.",
+   "opciones": [
+    "Redondeados y con ángulos salientes para su visibilidad",
+    "Redondeados y con ciertas aristas",
+    "Redondeados",
+    "Cuadrados o rectos, sin ángulos que sobre salgan del vehículo"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Artículo 27 del RNV: Los vehículos podrán contar con accesorios tales como defensas especiales delanteras y posteriores, barras antivuelco, parrillas de techo, alerones, spoilers, viseras, estribos, soportes y cubiertas de rueda de repuesto, soportes de galoneras, enganche para remolque, bases de pértigas y antenas, winches, escaleras posteriores, soportes centrales de toldo, tomas de aire del motor laterales, entre otros, siempre y cuando éstos tengan bordes redondeados, es decir que no presenten elementos punzocortantes, aristas ni ángulos salientes que representen peligro para las personas y atenten contra la seguridad.",
+   "correcta": 2
+  },
+  {
+   "id": 134,
+   "pregunta": "Los vehículos podrán contar con accesorios (defensas especiales delanteras, barras antivuelco, parrillas de techo, alerones, spoilers, viseras, estribos, etc.) siempre y cuando estos no excedan más de ______ de los extremos delantero y posterior del vehículo.",
+   "opciones": [
+    "250 mm.",
+    "200 mm",
+    "100 mm",
+    "150 mm"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Artículo 27 del RNV",
+   "correcta": 1
+  },
+  {
+   "id": 135,
+   "pregunta": "Sobre el limpiaparabrisas y lavaparabrisas es correcto:",
+   "opciones": [
+    "Como mínimo deben cubrir solo el área frente al piloto.",
+    "Como mínimo deben cubrir el área frente al piloto y copiloto.",
+    "El limpiaparabrisas debe cubrir el área del piloto y copiloto, y el lavabrisas solo el área frente al piloto.",
+    "No esta regulado en el área mínima, solo la exigibilidad de tener un solo limpiaparabrisas para el piloto."
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Artículo 14 del RNV 4. Limpiaparabrisas y lavaparabrisas, que como mínimo, cubran el área frente al piloto y copiloto.",
+   "correcta": 1
+  },
+  {
+   "id": 136,
+   "pregunta": "¿Cuales son las herramientas como mínimo que debe tener un vehículo para cambiar la rueda?, según el Reglamento Nacional de Vehículos",
+   "opciones": [
+    "Gata completa que soporte al menos el 30% del peso bruto del vehículo y llave de ruedas",
+    "Solo se exige la gata completa que soporte al menos el 40% del peso bruto del vehículo.",
+    "Gata completa que soporte el peso bruto del vehículo, llave de ruedas y seguro de las ruedas.",
+    "Set de llaves hexagonales y gata completa que soporte al menos el 30% del peso neto del vehículo."
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Artículo 14 del RNV 11. Rueda de repuesto y herramientas, como mínimo de acuerdo al siguiente detalle: 11.1 Una rueda de repuesto o de uso temporal, salvo que el vehículo cuente con un sistema alternativo al cambio de ruedas, que permita su movilidad hasta un taller de reparación. Tratándose de vehículos cuyos aros tengan diferentes diámetros, deben contar con una rueda de repuesto por cada diámetro de aro, salvo que el fabricante provea una sola rueda de repuesto compatible con las diferentes medidas de aro. 11.2. Herramientas para cambiar la rueda (gata completa que soporte al menos el 30% del peso bruto del vehículo y llave de ruedas), con excepción de aquellos vehículos que tengan sistemas alternativos como los indicados en el numeral 11.1 .",
+   "correcta": 0
+  },
+  {
+   "id": 137,
+   "pregunta": "¿A qué se consideran Vías Terrestres según el Reglamento Nacional de Vehículos?",
+   "opciones": [
+    "Sistema de vías públicas incluyendo las concesionadas, así como las privadas, por donde circulan los vehículos, a excepción de las vías férreas.",
+    "Vía en que los vehículos y las personas sólo tienen oportunidad a ingresar o salir de ella, por los lugares y bajo las condiciones fijadas por la Autoridad competente",
+    "Sistema de vías públicas, incluyendo las vías férreas, sin considerar las concesionadas y las privadas.",
+    "Vía dentro del ámbito urbano, destinada a la circulación de vehículos y peatones y eventualmente de animales"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Anexo II del RNV",
+   "correcta": 0
+  },
+  {
+   "id": 138,
+   "pregunta": "Quedan excluidos de la cobertura del Seguro Obligatorio de Accidentes de Tránsito, los accidentes:",
+   "opciones": [
+    "Causados en carreras de automóviles y otras competencias de vehículos motorizados",
+    "En lugares fuera del territorio nacional",
+    "En intersecciones sin señalización apropiada.",
+    "a y b son correctas"
+   ],
+   "grupo": "general",
+   "tema": "Documentos, seguro e infracciones",
+   "explicacion": "Fundamento: Art. 37 Reglamento del SOAT",
+   "correcta": 3
+  },
+  {
+   "id": 139,
+   "pregunta": "¿Que obligación tiene el conductor o propietario del vehículo de producirse un accidente con un vehículo coberturado con SOAT?",
+   "opciones": [
+    "Dar aviso a los bomberos",
+    "Dar aviso solo a la compañía de seguros",
+    "Dar aviso a la compañía de seguros y dejar constancia en la delegación de la PNP más cercana",
+    "Dar aviso solo a la PNP"
+   ],
+   "grupo": "general",
+   "tema": "Documentos, seguro e infracciones",
+   "explicacion": "Fundamento: Art. 15 Reglamento del SOAT",
+   "correcta": 2
+  },
+  {
+   "id": 140,
+   "pregunta": "¿Qué vehículos se encuentran obligados a contratar un SOAT?",
+   "opciones": [
+    "Motorizados y no motorizados",
+    "Vehículos automotores con excepción de los vehículos automotores de 2 ruedas, de hasta 50 cm3",
+    "Todo vehículo automotor que circule por el territorio nacional",
+    "Todo vehículo automotor con excepción de los vehículos oficiales"
+   ],
+   "grupo": "general",
+   "tema": "Documentos, seguro e infracciones",
+   "explicacion": "Fundamento: Art. 3 Reglamento del SOAT",
+   "correcta": 2
+  },
+  {
+   "id": 141,
+   "pregunta": "¿Cuál es el plazo de vigencia del SOAT?",
+   "opciones": [
+    "1 año",
+    "6 meses",
+    "4 años",
+    "2 años"
+   ],
+   "grupo": "general",
+   "tema": "Documentos, seguro e infracciones",
+   "explicacion": "Fundamento: Art. 12 Reglamento del SOAT",
+   "correcta": 0
+  },
+  {
+   "id": 142,
+   "pregunta": "¿Es requisito que se investigue previamente el accidente para que se brinde la cobertura del SOAT o CAT?",
+   "opciones": [
+    "No",
+    "Solo si hay víctimas mortales",
+    "Solo si el conductor se encontraba en presunto estado de ebriedad",
+    "Si"
+   ],
+   "grupo": "general",
+   "tema": "Documentos, seguro e infracciones",
+   "explicacion": "Fundamento: Art. 14 Reglamento del SOAT",
+   "correcta": 0
+  },
+  {
+   "id": 143,
+   "pregunta": "¿Cuál es los plazos que cuenta la compañía de seguros o la AFOCAT para pagar los gastos o indemnizaciones?",
+   "opciones": [
+    "15 días",
+    "10 días",
+    "5 días",
+    "30 días"
+   ],
+   "grupo": "general",
+   "tema": "Documentos, seguro e infracciones",
+   "explicacion": "Fundamento: Art. 33 Reglamento del SOAT",
+   "correcta": 1
+  },
+  {
+   "id": 144,
+   "pregunta": "¿Ante quién denuncio la falta de pago de coberturas por parte de la compañía de seguros?",
+   "opciones": [
+    "Ante el MTC",
+    "Ante la SBS",
+    "Ante el INDECOPI",
+    "b y c son correctas"
+   ],
+   "grupo": "general",
+   "tema": "Documentos, seguro e infracciones",
+   "explicacion": "Fundamento: Art. 40 Reglamento del SOAT",
+   "correcta": 2
+  },
+  {
+   "id": 145,
+   "pregunta": "Si usted contrata un SOAT en la \"Región A\" y realiza un viaje con su vehículo a la \"Región B\", en la cual tiene un accidente de tránsito. ¿Se encuentra coberturado por el SOAT?",
+   "opciones": [
+    "No, porque el SOAT solo tiene validez para la Región en donde fue contratado.",
+    "Es válida la cobertura solo en Regiones continuas.",
+    "Sí, porque la cobertura del SOAT es de alcance nacional.",
+    "Depende de las condiciones en las cuales se contrató el SOAT"
+   ],
+   "grupo": "general",
+   "tema": "Documentos, seguro e infracciones",
+   "correcta": 2
+  },
+  {
+   "id": 146,
+   "pregunta": "¿Qué vehículos se encuentran obligados a exhibir la Placa Única de Rodaje?",
+   "opciones": [
+    "Todos los vehículos automotores",
+    "Vehículos de transporte terrestre con excepción de los remolques y semiremolques",
+    "Todo vehículo que circule por las vías públicas, con excepción a los semiremolques",
+    "Todo vehículo motorizado y no motorizado que circule en las vías públicas terrestre"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Art. 5 Reglamento de Placa Única de Rodaje",
+   "correcta": 3,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 147,
+   "pregunta": "Los remolques y semiremolques llevan la placa del vehículo automotor que los hala.",
+   "opciones": [
+    "En ningún caso",
+    "Si.",
+    "Depende del tipo de estructura que se remolca.",
+    "Solo los remolques con un peso bruto menor de 750 Kg."
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Art. 7 y 8 Reglamento de Placa Única de Rodaje. Art. 266 Código de Tránsito",
+   "correcta": 3,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 148,
+   "pregunta": "¿Se puede añadir elementos adicionales a la placa única de rodaje?",
+   "opciones": [
+    "No",
+    "Si",
+    "Sí, previa autorización de la autoridad competente",
+    "Sí, siempre que sea de un color distinto a los elementos obligatorios de la placa única de rodaje"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Art. 14 Reglamento de Placa Única de Rodaje",
+   "correcta": 0,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 149,
+   "pregunta": "¿Qué tiempo de vigencia tiene la placa única de rodaje?",
+   "opciones": [
+    "15 años",
+    "20 años",
+    "Ilimitada",
+    "15 años con renovación automática"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Art. 18 Reglamento de Placa Única de Rodaje",
+   "correcta": 2,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 150,
+   "pregunta": "¿Qué entidad realiza la entrega de la placa única de rodaje?",
+   "opciones": [
+    "SUNARP",
+    "SUNARP y MTC",
+    "MTC, a través de una Entidad Concesionaria",
+    "a y c son correctas"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Art. 16 Reglamento de Placa Única de Rodaje",
+   "correcta": 2,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 151,
+   "pregunta": "¿En qué lugar del vehículo deber ser colocada la placa única de rodaje?",
+   "opciones": [
+    "en la parte delantera y posterior del vehículo",
+    "las planchas metálicas en la parte delantera y posterior del vehículo, y la calcomanía holográfica (tercera placa) en la parte superior derecha del parabrisas delantero",
+    "las planchas metálicas en la parte delantera y posterior del vehículo, y la calcomanía holográfica (tercera placa) en la parte inferior derecha del parabrisas delantero",
+    "las planchas metálicas en la parte delantera y posterior del vehículo, y la calcomanía holográfica (tercera placa) en la parte inferior derecha del parabrisas trasero"
+   ],
+   "grupo": "general",
+   "explicacion": "Fundamento: Art. 11 Reglamento de Placa Única de Rodaje",
+   "correcta": 2,
+   "tema": "Documentos, seguro e infracciones"
+  },
+  {
+   "id": 152,
+   "pregunta": "¿Cuál es la primera acción a realizar en caso de un accidente de tránsito?",
+   "opciones": [
+    "Examinar a las víctimas",
+    "Inmovilizar a las víctimas",
+    "Llamar a los números de emergencia (116 Bomberos; 105 Policía)",
+    "Todas las anteriores"
+   ],
+   "grupo": "general",
+   "correcta": 2,
+   "tema": "Emergencias y mecánica"
+  },
+  {
+   "id": 153,
+   "pregunta": "¿Cómo mantener el estado de conciencia de una persona herida en un accidente de tránsito?",
+   "opciones": [
+    "Aplicando paños de agua fría en la nuca",
+    "Realizando constantes preguntas; tales como: ¿Cómo te llamas?, ¿Dónde estás?, etc.",
+    "Aplicando paños de agua fría en la frente",
+    "Tomando su pulso"
+   ],
+   "grupo": "general",
+   "correcta": 1,
+   "tema": "Emergencias y mecánica"
+  },
+  {
+   "id": 154,
+   "pregunta": "¿Una vez contacatdo al nùmero de emergencia, qué acciones debe realizar con una persona herida en un accidente de tránsito?",
+   "opciones": [
+    "Girar su torso hacia la derecha",
+    "Inmovilizar al herido",
+    "Aflojar sus ropas, correas y/o corbatas que puedan estar oprimiendo el cuello y vías respiratorias",
+    "b y c son correctas"
+   ],
+   "grupo": "general",
+   "correcta": 3,
+   "tema": "Emergencias y mecánica"
+  },
+  {
+   "id": 155,
+   "pregunta": "¿Cuál es la manera correcta de verificar el pulso de una persona herida?",
+   "opciones": [
+    "Colando los dedos índice y medio sobre un lado del cuello, presionando ligeramente las arterias carótidas",
+    "Realizando una leve presión con la palma de la mano en la parte central del pecho del herido",
+    "Colocando uno de las orejas en el pecho de la víctima para escuchar los latidos del corazón",
+    "N.A"
+   ],
+   "grupo": "general",
+   "correcta": 0,
+   "tema": "Emergencias y mecánica"
+  },
+  {
+   "id": 156,
+   "pregunta": "Para detener una hemorragia profusa se debe:",
+   "opciones": [
+    "Poner una venda en la zona afectada del cuerpo",
+    "Lavar con agua la zona afectada del cuerpo para quitar cualquier residuo que pueda infectar la herida",
+    "Hacer compresión en la zona afectada",
+    "Todas las anteriores"
+   ],
+   "grupo": "general",
+   "correcta": 2,
+   "tema": "Emergencias y mecánica"
+  },
+  {
+   "id": 157,
+   "pregunta": "Es una licencia de conducir que se obtiene por otorgamiento directo",
+   "opciones": [
+    "Clase A Categoría II A",
+    "Clase A Categoría III C",
+    "Clase A Categoría II B",
+    "Clase A Categoría I"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 12 del Reglamento de Licencias",
+   "correcta": 3
+  },
+  {
+   "id": 158,
+   "pregunta": "Es una licencia de conducir que se obtiene por recategorización",
+   "opciones": [
+    "Clase A Categoría I",
+    "Clase A Categoría III C",
+    "Clase B Categoría II B.",
+    "Clase B Categoría I"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 12 del Reglamento de Licencias",
+   "correcta": 1
+  },
+  {
+   "id": 159,
+   "pregunta": "Es una licencia de conducir que se obtiene por recategorización",
+   "opciones": [
+    "Clase A Categoría I",
+    "Clase A Categoría II A",
+    "Clase B Categoría II B.",
+    "Clase B Categoría I"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 12 del Reglamento de Licencias",
+   "correcta": 1
+  },
+  {
+   "id": 160,
+   "pregunta": "Es una licencia de conducir que se obtiene por recategorización",
+   "opciones": [
+    "Clase A Categoría I",
+    "Clase A Categoría II B",
+    "Clase B Categoría II B.",
+    "Clase B Categoría I"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 12 del Reglamento de Licencias",
+   "correcta": 1
+  },
+  {
+   "id": 161,
+   "pregunta": "Es una licencia de conducir que se obtiene por recategorización",
+   "opciones": [
+    "Clase A Categoría I",
+    "Clase A Categoría III A",
+    "Clase B Categoría II B.",
+    "Clase B Categoría I"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 12 del Reglamento de Licencias",
+   "correcta": 1
+  },
+  {
+   "id": 162,
+   "pregunta": "Es una licencia de conducir que se obtiene por recategorización",
+   "opciones": [
+    "Clase A Categoría I",
+    "Clase A Categoría III B",
+    "Clase B Categoría II B.",
+    "Clase B Categoría I"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 12 del Reglamento de Licencias",
+   "correcta": 1
+  },
+  {
+   "id": 163,
+   "pregunta": "No es un requisito para la revalidación de la licencia de conducir",
+   "opciones": [
+    "Aprobación del examen de habilidades en la conducción",
+    "No contar con multas pendientes de pago por infracciones de tránsito",
+    "Aprobación del examen de conocimientos",
+    "No estar suspendido o inhabilitado, según la información del Registro Nacional de Sanciones"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 19 del Reglamento de Licencias",
+   "correcta": 0
+  },
+  {
+   "id": 164,
+   "pregunta": "Es un requisito para la revalidación de la licencia de conducir",
+   "opciones": [
+    "No contar con multas pendientes de pago por infracciones de tránsito",
+    "Presentar constancia de estudios",
+    "Presentar certificado de antecedentes penales o judiciales",
+    "Acreditar experiencia previa en la conducción"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 19 del Reglamento de Licencias",
+   "correcta": 0
+  },
+  {
+   "id": 165,
+   "pregunta": "No es un requisito para la revalidación de la licencia de conducir",
+   "opciones": [
+    "Acreditar experiencia previa en la conducción",
+    "No contar con multas pendientes de pago",
+    "Aprobación del examen de conocimientos",
+    "No estar suspendido o inhabilitado, según la información del Registro Nacional de Sanciones"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 19 del Reglamento de Licencias",
+   "correcta": 0
+  },
+  {
+   "id": 166,
+   "pregunta": "Es un requisito para la revalidación de la licencia de conducir",
+   "opciones": [
+    "No estar suspendido o inhabilitado, según la información del Registro Nacional de Sanciones",
+    "Presentar récord del conductor",
+    "Presentar certificado de antecedentes penales o judiciales",
+    "Acreditar experiencia previa en la conducción"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 19 del Reglamento de Licencias",
+   "correcta": 0
+  },
+  {
+   "id": 167,
+   "pregunta": "No es un requisito para la revalidación de la licencia de conducir",
+   "opciones": [
+    "Presentar constancia de estudios",
+    "No contar con multas pendientes de pago por infracciones de tránsito",
+    "Aprobación del examen de conocimientos",
+    "No estar suspendido o inhabilitado, según la información del Registro Nacional de Sanciones"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 19 del Reglamento de Licencias",
+   "correcta": 0
+  },
+  {
+   "id": 168,
+   "pregunta": "Es un requisito para la revalidación de la licencia de conducir",
+   "opciones": [
+    "Certificado de Salud para licencias de conducir",
+    "Presentar récord del conductor",
+    "Presentar certificado de antecedentes penales o judiciales",
+    "Acreditar experiencia previa en la conducción"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 19 del Reglamento de Licencias",
+   "correcta": 0
+  },
+  {
+   "id": 169,
+   "pregunta": "La vigencia del certificado de salud para licencias de conducir es de ______ para que el postulante concluya satisfactoriamente la obtención de todos los demás requisitos establecidos en el presente reglamento.",
+   "opciones": [
+    "3 meses",
+    "6 meses",
+    "9 meses",
+    "1 año"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 40 del Reglamento de Licencias",
+   "correcta": 1
+  },
+  {
+   "id": 170,
+   "pregunta": "La solicitud de revalidación de la licencia de conducir puede presentarse dentro de los ______ días calendario anteriores a la fecha de revalidación consignada en la licencia de conducir o en cualquier momento después de culminado su plazo de vigencia, sin perjuicio de la prohibición de conducción con una licencia vencida.",
+   "opciones": [
+    "15",
+    "60",
+    "90",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 19 del Reglamento de Licencias",
+   "correcta": 1
+  },
+  {
+   "id": 171,
+   "pregunta": "Como consecuencia del diagnóstico efectuado en la evaluación médica y psicológica, se pueden consignar restricciones en la licencia de conducir como las siguientes:",
+   "opciones": [
+    "Con lentes correctores externos o de contacto",
+    "Vehículos automotores especialmente acondicionados",
+    "Todas las anteriores",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 19 del Reglamento de Licencias",
+   "correcta": 2
+  },
+  {
+   "id": 172,
+   "pregunta": "Como consecuencia del diagnóstico efectuado en la evaluación médica y psicológica, se pueden consignar restricciones en la licencia de conducir como las siguientes:",
+   "opciones": [
+    "Con dos espejos retrovisores laterales y espejo con ángulo de 180 grados.",
+    "Con audífonos",
+    "Todas las anteriores",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 19 del Reglamento de Licencias",
+   "correcta": 2
+  },
+  {
+   "id": 173,
+   "pregunta": "Es un beneficio de la conducción eficiente",
+   "opciones": [
+    "Reducir el consumo de combustible",
+    "Reducir la emisión de gases contaminantes",
+    "Reducir la tasa de accidentes",
+    "Todas las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Conducción eficiente",
+   "explicacion": "Fundamento: Numeral 1 del Manual de Conducción eficiente",
+   "correcta": 3
+  },
+  {
+   "id": 174,
+   "pregunta": "Según la técnica de conducción eficiente, ¿cuando se enciende el motor del vehículo?",
+   "opciones": [
+    "Antes de colocarse el cinturón de seguridad",
+    "Al mismo tiempo que se regula el retrovisor",
+    "Cuando todo este listo para partir",
+    "Antes de alistarte para partir."
+   ],
+   "grupo": "general",
+   "tema": "Conducción eficiente",
+   "explicacion": "Fundamento: Literal a) del numeral 3.1del Manual de Conducción eficiente",
+   "correcta": 2
+  },
+  {
+   "id": 175,
+   "pregunta": "¿Como se debe arrancar un vehículo?",
+   "opciones": [
+    "Pisando el acelerador un poco",
+    "Sin pisar el acelerador",
+    "Es igual porque lo hace la electrónica",
+    "En ralentí"
+   ],
+   "grupo": "general",
+   "tema": "Conducción eficiente",
+   "explicacion": "Fundamento: Literal b) del numeral 3.1del Manual de Conducción eficiente",
+   "correcta": 1
+  },
+  {
+   "id": 176,
+   "pregunta": "Tener un neumático (llanta) con una presión por debajo de la que indica el fabricante ______ un ______ consumo de combustible.",
+   "opciones": [
+    "Ocasiona/Menor",
+    "Ocasiona/mayor",
+    "No ocasiona/mayor",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Conducción eficiente",
+   "explicacion": "Fundamento: Literal g) del numeral 3.2 del Manual de Conducción eficiente",
+   "correcta": 1
+  },
+  {
+   "id": 177,
+   "pregunta": "Tener un neumático (llanta) con una presión por encima de la que indica el fabricante ______ la amortiguación propia del neumático.",
+   "opciones": [
+    "Aumenta",
+    "Mantiene",
+    "Reduce",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Conducción eficiente",
+   "explicacion": "Fundamento: Literal g) del numeral 3.2 del Manual de Conducción eficiente",
+   "correcta": 2
+  },
+  {
+   "id": 178,
+   "pregunta": "Un uso excesivo del freno, ______ el consumo de combustible.",
+   "opciones": [
+    "Optimiza",
+    "Disminuye.",
+    "Incrementa",
+    "Ninguno de los anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Conducción eficiente",
+   "explicacion": "Fundamento: Literal e) del numeral 3.1del Manual de Conducción eficiente",
+   "correcta": 2
+  },
+  {
+   "id": 179,
+   "pregunta": "¿A qué se denomina conducción agresiva?",
+   "opciones": [
+    "Imprudencia al conducir",
+    "Continuas aceleraciones y frenadas bruscas.",
+    "Conducir en estricto cumplimiento de la normativa",
+    "a y b son correctas"
+   ],
+   "grupo": "general",
+   "tema": "Conducción eficiente",
+   "explicacion": "Fundamento: Numeral 6 del Manual de Conducción eficiente",
+   "correcta": 1
+  },
+  {
+   "id": 180,
+   "pregunta": "Tener un neumático (llanta) con una presión por debajo de la que indica el fabricante ______ un ______ desgaste.",
+   "opciones": [
+    "Ocasiona/mayor",
+    "Ocasiona/menor",
+    "No ocasiona/mayor",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Conducción eficiente",
+   "explicacion": "Fundamento: Literal g) del numeral 3.2 del Manual de Conducción eficiente",
+   "correcta": 0
+  },
+  {
+   "id": 181,
+   "pregunta": "Marque la respuesta correcta respecto del Tacómetro de un vehículo",
+   "opciones": [
+    "Indica la velocidad del giro del motor en revoluciones por minuto (RPM) y refleja su funcionamiento.",
+    "Su vigilancia permite que el conductor realice los cambios de marcha en los rangos recomendados",
+    "Ayuda a reducir el consumo de combustible.",
+    "Todas las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Conducción eficiente",
+   "explicacion": "Fundamento: Numeral 4.2 del Manual de Conducción eficiente",
+   "correcta": 3
+  },
+  {
+   "id": 182,
+   "pregunta": "Según el proyecto Planificación ante el Cambio Climático del Perú, el sector transportes es la fuente más importante de ______, específicamente el ______.",
+   "opciones": [
+    "Emisiones de CO2/Transporte Terrestre",
+    "Ingresos de divisas para el país/Transporte Acuático",
+    "Emisiones de CO2/Transporte Acuático",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Conducción eficiente",
+   "explicacion": "Fundamento: Numeral 5 del Manual de Conducción eficiente",
+   "correcta": 0
+  },
+  {
+   "id": 183,
+   "pregunta": "Es una técnica de conducción eficiente:",
+   "opciones": [
+    "Evitar circular en neutro, sobre todo en bajadas",
+    "Pisar a fondo el acelerador",
+    "Mantener una velocidad constante evitando aceleraciones fuertes y frenadas bruscas.",
+    "Solo la b es incorrecta"
+   ],
+   "grupo": "general",
+   "tema": "Conducción eficiente",
+   "explicacion": "Fundamento: Numeral 6 del Manual de Conducción eficiente",
+   "correcta": 3
+  },
+  {
+   "id": 184,
+   "pregunta": "Marque la respuesta correcta respecto a las siguientes premisas",
+   "opciones": [
+    "La seguridad de las personas es más importante que la conducción eficiente",
+    "Debe mantenerse la velocidad constante aunque esto implique avanzar rápidamente en esquinas y ante el cruce de peatones.",
+    "Siempre se debe priorizar la seguridad antes que la economía del combustible",
+    "a y c son correctas"
+   ],
+   "grupo": "general",
+   "tema": "Conducción eficiente",
+   "explicacion": "Fundamento: Numeral 6 del Manual de Conducción eficiente",
+   "correcta": 3
+  },
+  {
+   "id": 185,
+   "pregunta": "Si se encuentra detenido por más de 1 minuto se recomienda",
+   "opciones": [
+    "Apagar el motor del vehículo",
+    "Poner el motor del vehículo en neutro",
+    "Poner en ralentí el vehículo.",
+    "Ninguna de los anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Conducción eficiente",
+   "explicacion": "Fundamento: Numeral 3.1 del Manual de Conducción eficiente",
+   "correcta": 0
+  },
+  {
+   "id": 186,
+   "pregunta": "La baja presión de los neumáticos de un vehículo:",
+   "opciones": [
+    "Disminuirá el rozamiento y el calentamiento de los neumáticos.",
+    "Aumentará el rozamiento y el calentamiento de los neumáticos.",
+    "Disminuirá el rozamiento y aumentará el enfriamiento de los neumáticos.",
+    "Reducirá la velocidad"
+   ],
+   "grupo": "general",
+   "tema": "Mecánica",
+   "explicacion": "Fundamento: Al tener baja presión, el neumático está sometido a cargas excesivas sin el soporte necesario por lo que se deformará más y aumentará el rozamiento",
+   "correcta": 1
+  },
+  {
+   "id": 187,
+   "pregunta": "¿Qué es importante para un correcto mantenimiento básico del vehículo?",
+   "opciones": [
+    "Llevar frecuentemente el vehículo al taller.",
+    "Que el conductor sepa realizar ciertas reparaciones del vehículo.",
+    "Realizar una inspección visual y controles básicos diarios",
+    "Llevar al taller del concesionario autorizado"
+   ],
+   "grupo": "general",
+   "tema": "Mecánica",
+   "explicacion": "Fundamento: Sin mayor gasto de tiempo y dinero, una rápida inspecciòn visual y controles básicos es suficiente para el mantenimiento básico del vehículo",
+   "correcta": 2
+  },
+  {
+   "id": 188,
+   "pregunta": "¿Qué indica la viscosidad de un aceite?",
+   "opciones": [
+    "La capacidad de pegarse sobre las superficies a lubricar.",
+    "La mayor o menor facilidad para pasar por las canalizaciones.",
+    "La capacidad de no descomponerse y permanecer inalterable con el tiempo.",
+    "Su capacidad higroscópica"
+   ],
+   "grupo": "general",
+   "tema": "Mecánica",
+   "explicacion": "Fundamento: Es la capacidad de fluir sin mayor resistencia. En términos prácticos esto permite que se distribuya por todos los conductos diseñados para el paso del aceite",
+   "correcta": 1
+  },
+  {
+   "id": 189,
+   "pregunta": "¿Qué es un cuenta revoluciones en el panel de instrumentos?",
+   "opciones": [
+    "Un indicador del número de vueltas que da el motor por una unidad de tiempo",
+    "Un indicador del número de vueltas que da el neumático por una unidad de tiempo",
+    "Un indicador del número de vueltas que da el diferencial por una unidad de tiempo",
+    "Un indicador del número de vueltas que da la caja de cambios por una unidad de tiempo"
+   ],
+   "grupo": "general",
+   "tema": "Mecánica",
+   "explicacion": "Fundamento: Es el llamado tacómetro que calcula el número de vueltas del cigüeñal o volante del motor. Se suele usar revoluciones por minuto",
+   "correcta": 0
+  },
+  {
+   "id": 190,
+   "pregunta": "¿Cómo se deben ajustar las tuercas de las ruedas?",
+   "opciones": [
+    "No tiene orden",
+    "De forma cruzada",
+    "En secuencia",
+    "De atrás hacia delante"
+   ],
+   "grupo": "general",
+   "tema": "Mecánica",
+   "explicacion": "Fundamento: El ajuste cruzado garantiza que las tuercas hagan el contacto correcto en un sentido para luego pasar al otro sentido. Al hacerlo en forma circular se produce un desnivel que fuerza el apriete final.",
+   "correcta": 1
+  },
+  {
+   "id": 191,
+   "pregunta": "Con el vehículo en funcionamiento, que indica la luz roja en forma de batería",
+   "opciones": [
+    "Que la batería esta descargada",
+    "El alternador dejo de funcionar",
+    "Que la batería esta desconectada",
+    "Que la batería se encuentra con mucha carga"
+   ],
+   "grupo": "general",
+   "tema": "Mecánica",
+   "explicacion": "Fundamento: Esa luz roja con forma de bateria es el testigo que algo anda mal con el sistema de carga, puede ser un defecto del alternador o conexiones o simplemente la batería ya deja de cargar adecuadamente. Si la batería está descargada no debe ni encender ninguna luz testigo",
+   "correcta": 1
+  },
+  {
+   "id": 192,
+   "pregunta": "El refrigerante circula a través del motor impulsado por:",
+   "opciones": [
+    "Bomba de agua",
+    "Presión de aire",
+    "Pistón de vacío",
+    "Bomba de alimentación"
+   ],
+   "grupo": "general",
+   "tema": "Mecánica",
+   "explicacion": "Fundamento: El refrigerante circula por medio de una bomba hidráulica. El vehículo tiene muchas bombas, en este caso se suele llamar bomba de agua",
+   "correcta": 0
+  },
+  {
+   "id": 193,
+   "pregunta": "¿Qué entiende por panel de instrumentos?",
+   "opciones": [
+    "Señales de control en el tablero.",
+    "Indicadores luminosos al alcance de la vista.",
+    "Todas las anteriores.",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "general",
+   "tema": "Mecánica",
+   "explicacion": "Fundamento: Tambien es llamado tablero de instrumentos o consola y contienen muchos indicadores luminosos que advierten el estado de los sistemas del vehículo",
+   "correcta": 2
+  },
+  {
+   "id": 194,
+   "pregunta": "¿Los vehículos de categoría L deben contar con dispositivos para descansar los pies del conductor y de las personas transportadas ?",
+   "opciones": [
+    "Si",
+    "No",
+    "Depende de la carrocería del vehículo de categoría L",
+    "Solo deben contar con dispositivos para descansar los pies del conductor, no siendo obligatorio para las personas transportadas."
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Artículo 15.- Requisitos técnicos adicionales para los vehículos de la categoría L Adicionalmente, los vehículos de la categoría L deben contar con dispositivos para descansar los pies del conductor y de las personas transportadas.",
+   "correcta": 0
+  },
+  {
+   "id": 195,
+   "pregunta": "¿La Luz baja de un vehículo de categoría L debe ser de color?",
+   "opciones": [
+    "Solo Blanco",
+    "Solo Amarillo",
+    "Cualquier color siempre que no sean centellantes",
+    "Blanco o Amarillo"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: El numeral 1 del Anexo III del RNV, señala que la luz alumbrado interior es color Blanco y en la Nota 11 indica que las luces interiores de los vehículos no deben ser de colores distintos al blanco y en ningún caso podrán ser intermitentes, centellantes o estroboscópicas",
+   "correcta": 2
+  },
+  {
+   "id": 196,
+   "pregunta": "Según la clasificación vehicular, un vehículo automotor de tres ruedas se clasifica en la(s) categoría(s):",
+   "opciones": [
+    "L1, L2 y L3.",
+    "L2, L4 y L5",
+    "L3 y L5",
+    "L2, L3 y L5"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Anexo I del RNV",
+   "correcta": 1
+  },
+  {
+   "id": 197,
+   "pregunta": "¿A qué distancia como mínimo debe ser audible el sonido de la bocina para los vehículos de categoría L?",
+   "opciones": [
+    "100 metros",
+    "50 metros",
+    "30 metros",
+    "No existe mínimo siempre que estén dentro de los límites máximos permisibles para emisiones sonoras"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Artículo 13 del RNV: 8. Bocina de sonido uniforme y continuo, audible como mínimo a una distancia de 50 metros para la categoría L y de 100 metros para la categorías M y N, cuya intensidad esté dentro de los Límites Máximos Permisibles que se establezcan. Únicamente se permite la instalación de sirenas en ambulancias, vehículos de bomberos, vehículos de rescate, vehículos policiales y vehículos celulares.",
+   "correcta": 1
+  },
+  {
+   "id": 198,
+   "pregunta": "¿ Qué color esta permitido para la luz alta adicional en un vehículo de categoría L?",
+   "opciones": [
+    "Solo Blanco",
+    "Blanco o Amarillo",
+    "Blanco, Amarillo o Azul",
+    "Solo Amarillo"
+   ],
+   "grupo": "general",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Anexo III del RNV",
+   "correcta": 1
+  },
+  {
+   "id": 199,
+   "pregunta": "La licencia de conducir clase B categoría II C permite conducir vehículos señalados en la categoría",
+   "opciones": [
+    "B II a",
+    "B II b",
+    "A I",
+    "Sólo a) y b)"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 12 del Reglamento de Licencias",
+   "correcta": 3
+  },
+  {
+   "id": 200,
+   "pregunta": "La licencia de conducir clase B categoría II B autoriza a conducir vehículos de la categoría.",
+   "opciones": [
+    "L3",
+    "L4.",
+    "L5",
+    "Sólo a) y b)"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 9 del Reglamento de Licencias",
+   "correcta": 3
+  },
+  {
+   "id": 201,
+   "pregunta": "La licencia de conducir Clase B categoría II A, autoriza conducir vehículos de la categoría.",
+   "opciones": [
+    "L1.",
+    "L2.",
+    "L5",
+    "Sólo a) y b)"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 9 del Reglamento de Licencias",
+   "correcta": 3
+  },
+  {
+   "id": 202,
+   "pregunta": "Las licencias de conducir de Clase B tienen una vigencia de…",
+   "opciones": [
+    "3 años",
+    "5 años",
+    "8 años",
+    "2 años"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 18 del Reglamento de Licencias",
+   "correcta": 1
+  },
+  {
+   "id": 203,
+   "pregunta": "El grado de instrucción requerido para obtener una licencia de conducir B-II A es:",
+   "opciones": [
+    "Primaria incompleta",
+    "Primaria completa",
+    "Secundaria incompleta",
+    "Secundaria completa"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 10 del Reglamento de Licencias",
+   "correcta": 1
+  },
+  {
+   "id": 204,
+   "pregunta": "Es un requisito para la obtención de una licencia de conducir B-II A",
+   "opciones": [
+    "Tener una edad mínima de 18 años",
+    "Presentar constancia de estudios que acredite que el postulante culminó la secundaria.",
+    "Presentar una declaración jurada de no tener antecedentes penales ni judiciales",
+    "Presentar certificado de no tener antecedentes penales ni judiciales"
+   ],
+   "grupo": "general",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 13 del Reglamento de Licencias",
+   "correcta": 0
+  },
+  {
+   "id": 205,
+   "pregunta": "¿Es obligatorio que un vehículo de categoría L5 cuente con luz de posición delantera y luz de posición posterior?",
+   "opciones": [
+    "No, es opcional",
+    "Si.",
+    "Solo es obligatoria a la Luz de posición posterior.",
+    "No se encuentra regulado si es obligatorio o opcional."
+   ],
+   "grupo": "especifica",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Numeral 1 del Anexo III del RNV",
+   "correcta": 1
+  },
+  {
+   "id": 206,
+   "pregunta": "¿A qué distancia como mínimo debe ser audible el sonido de la bocina para los vehículos de categoría L?",
+   "opciones": [
+    "100 metros",
+    "50 metros",
+    "30 metros",
+    "No existe mínimo siempre que estén dentro de los límites máximos permisibles para emisiones sonoras"
+   ],
+   "grupo": "especifica",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Artículo 13 del RNV: 8. Bocina de sonido uniforme y continuo, audible como mínimo a una distancia de 50 metros para la categoría L y de 100 metros para la categorías M y N, cuya intensidad esté dentro de los Límites Máximos Permisibles que se establezcan. Únicamente se permite la instalación de sirenas en ambulancias, vehículos de bomberos, vehículos de rescate, vehículos policiales y vehículos celulares.",
+   "correcta": 1
+  },
+  {
+   "id": 207,
+   "pregunta": "Los vehículos menores destinados al servicio de transporte público especial de pasajeros deben cumplir con lo siguiente:",
+   "opciones": [
+    "Ser de la categoría L5, contar con parachoques posterior y láminas retroflectivas.",
+    "Ser de la categoría L3 y contar con parachoque posterior",
+    "Ser de la categoría L y contar con láminas retroflectivas",
+    "Solo ser de la categoría L5"
+   ],
+   "grupo": "especifica",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Artículo 26 del RNV",
+   "correcta": 0
+  },
+  {
+   "id": 208,
+   "pregunta": "¿Cuál definición corresponde a un vehículo de categoría L5?",
+   "opciones": [
+    "Vehículos de tres ruedas asimétricas al eje longitudinal del vehículo, de mas de 50 cm3 o una velocidad mayor de 50 km/h.",
+    "Vehículos de tres ruedas, de hasta 50 cm3 y velocidad máxima de 50 km/h",
+    "Vehículos de dos ruedas, de mas de 50 cm3 o velocidad mayor a 50 km/h.",
+    "Vehículos de tres ruedas simétricas al eje longitudinal del vehículo, de mas de 50 cm3 o velocidad mayor a 50 km/h y cuyo peso bruto vehicular no exceda de una tonelada."
+   ],
+   "grupo": "especifica",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Anexo I del RNV",
+   "correcta": 3
+  },
+  {
+   "id": 209,
+   "pregunta": "¿ Qué color esta permitido para la luz alta adicional en un vehículo de categoría L?",
+   "opciones": [
+    "Solo Blanco",
+    "Blanco o Amarillo",
+    "Blanco, Amarillo o Azul",
+    "Solo Amarillo"
+   ],
+   "grupo": "especifica",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Anexo III del RNV",
+   "correcta": 1
+  },
+  {
+   "id": 210,
+   "pregunta": "¿ Qué color esta permitido para la luz direccional posterior en un vehículo de categoría L5?",
+   "opciones": [
+    "Amarillo o Rojo",
+    "Amarillo o Naranja",
+    "Solo Amarillo",
+    "Blanco, Amarillo o Naranja"
+   ],
+   "grupo": "especifica",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Anexo III del RNV",
+   "correcta": 0
+  },
+  {
+   "id": 211,
+   "pregunta": "¿ Es obligatoria la luz de placa posterior para los vehículos de categoría L?",
+   "opciones": [
+    "Si",
+    "No, es opcional",
+    "No aplica para vehículos menores",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "especifica",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Anexo III del RNV",
+   "correcta": 0
+  },
+  {
+   "id": 212,
+   "pregunta": "¿Es obligatorio contar con el sistema de freno de estacionamiento para los vehículos de categoría L5?",
+   "opciones": [
+    "Si",
+    "No, es opcional",
+    "No aplica para vehículos menores",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "especifica",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Anexo III del RNV",
+   "correcta": 1
+  },
+  {
+   "id": 213,
+   "pregunta": "Cuáles son los instrumentos e indicadores de luz que deben contar vehículos de categoría L de forma obligatoria?",
+   "opciones": [
+    "Luz de testigo de luz alta, luz de testigo de direccionales, velocímetro y odómetro e indicador de nivel de combustible.",
+    "Luz de testigo de direccionales, velocímetro, odómetro y Tacógrafo",
+    "Luz de testigo de luz alta, luz de testigo de direccionales, velocímetro y odómetro.",
+    "indicador de nivel de combustible, Luz de testigo de luz alta y velocímetro"
+   ],
+   "grupo": "especifica",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Numeral 5 del Anexo III del RNV",
+   "correcta": 2
+  },
+  {
+   "id": 214,
+   "pregunta": "¿Dónde debe ubicarse el depósito de combustible para un vehículo de categoría L2 y L5?",
+   "opciones": [
+    "De acuerdo al Diseño del fabricante. Si el vehículo no es completamente cerrado podrá ubicarse como en los vehículos de las categorías L1 y L3.",
+    "En la parte externa del vehículo. Si el vehículo no es completamente cerrado podrá ubicarse como en los vehículos de las categorías L1 y L3.",
+    "En la parte externa de la cabina",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "especifica",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Numeral 8 del Anexo III del RNV",
+   "correcta": 1
+  },
+  {
+   "id": 215,
+   "pregunta": "¿Cuál es la ubicación que debe tener el tubo de escape de un vehículo categoría L5?",
+   "opciones": [
+    "La salida del tubo de escape debe descargar las emisiones del motor hacia atrás del vehículo",
+    "La salida del tubo de escape debe estar ubicada a 300mm como máximo del extremo posterior del compartimiento de pasajeros y descargar las emisiones del motor hacia atrás del vehículo",
+    "El extremo del tubo de escape no debe sobresalir del vehículo y debe descargar las emisiones del motor por la parte posterior o lateral izquierda del vehículo",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "especifica",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Numeral 9 del Anexo III del RNV",
+   "correcta": 1
+  },
+  {
+   "id": 216,
+   "pregunta": "Las láminas de retroreflectivas deben estar compuestas por:",
+   "opciones": [
+    "Blanca y Anaranjada",
+    "Amarilla y Roja",
+    "Blanca y Amarilla",
+    "Blanca y Roja"
+   ],
+   "grupo": "especifica",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Numeral 10 del Anexo III del RNV",
+   "correcta": 3
+  },
+  {
+   "id": 217,
+   "pregunta": "Las láminas deben colocarse a no menos de ______ mm y no más de ______ m sobre la superficie de la carretera.",
+   "opciones": [
+    "300 y 1,60",
+    "200 y 1,60",
+    "300 y 1,40",
+    "350 y 1,50"
+   ],
+   "grupo": "especifica",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Numeral 10 del Anexo III del RNV",
+   "correcta": 0
+  },
+  {
+   "id": 218,
+   "pregunta": "¿Qué porcentaje como máximo de oscurecimiento debe tener los parabrisas de vidrio de seguridad para los vehículos menores?",
+   "opciones": [
+    "40%",
+    "20%.",
+    "30%.",
+    "50%"
+   ],
+   "grupo": "especifica",
+   "tema": "Vehículos e inspección técnica",
+   "explicacion": "Fundamento: Artículo 26 del RNV",
+   "correcta": 2
+  },
+  {
+   "id": 219,
+   "pregunta": "La licencia de conducir clase B categoría II C permite conducir vehículos señalados en la categoría",
+   "opciones": [
+    "B II a",
+    "B II b",
+    "A I",
+    "Sólo a) y b)"
+   ],
+   "grupo": "especifica",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 12 del Reglamento de Licencias",
+   "correcta": 3
+  },
+  {
+   "id": 220,
+   "pregunta": "La licencia de conducir clase B categoría II B autoriza a conducir vehículos de la categoría.",
+   "opciones": [
+    "L3",
+    "L4.",
+    "L5",
+    "Sólo a) y b)"
+   ],
+   "grupo": "especifica",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 9 del Reglamento de Licencias",
+   "correcta": 3
+  },
+  {
+   "id": 221,
+   "pregunta": "La licencia de conducir Clase B categoría II A, autoriza conducir vehículos de la categoría.",
+   "opciones": [
+    "L1.",
+    "L2.",
+    "L5",
+    "Sólo a) y b)"
+   ],
+   "grupo": "especifica",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 9 del Reglamento de Licencias",
+   "correcta": 3
+  },
+  {
+   "id": 222,
+   "pregunta": "Las licencias de conducir de Clase B tienen una vigencia de…",
+   "opciones": [
+    "3 años",
+    "5 años",
+    "8 años",
+    "2 años"
+   ],
+   "grupo": "especifica",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 18 del Reglamento de Licencias",
+   "correcta": 1
+  },
+  {
+   "id": 223,
+   "pregunta": "Es una licencia de conducir que se obtiene por otorgamiento directo",
+   "opciones": [
+    "Clase A Categoría II A",
+    "Clase A Categoría III C",
+    "Clase A Categoría II B",
+    "Clase B Categoría I"
+   ],
+   "grupo": "especifica",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 12 del Reglamento de Licencias",
+   "correcta": 3
+  },
+  {
+   "id": 224,
+   "pregunta": "Es una licencia de conducir que se obtiene por otorgamiento directo",
+   "opciones": [
+    "Clase A Categoría II A",
+    "Clase A Categoría III C",
+    "Clase A Categoría II B",
+    "Clase B Categoría II C"
+   ],
+   "grupo": "especifica",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 12 del Reglamento de Licencias",
+   "correcta": 3
+  },
+  {
+   "id": 225,
+   "pregunta": "Es una licencia de conducir que se obtiene por otorgamiento directo",
+   "opciones": [
+    "Clase A Categoría II A",
+    "Clase A Categoría III C",
+    "Clase A Categoría II B",
+    "Clase B Categoría II B"
+   ],
+   "grupo": "especifica",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 12 del Reglamento de Licencias",
+   "correcta": 3
+  },
+  {
+   "id": 226,
+   "pregunta": "Es un requisito para la obtención de una licencia de conducir B-II C",
+   "opciones": [
+    "Presentar una Constancia de Finalización del Programa de Formación de Conductores - COFIPRO expedida por una Escuela de Conductores",
+    "Presentar constancia de estudios que acredite que el postulante culminó la secundaria.",
+    "Presentar una declaración jurada de no tener antecedentes penales ni judiciales",
+    "Presentar certificado de no tener antecedentes penales ni judiciales"
+   ],
+   "grupo": "especifica",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 13 del Reglamento de Licencias",
+   "correcta": 0
+  },
+  {
+   "id": 227,
+   "pregunta": "La licencia de conducir clase B categoría II C permite conducir vehículos de las siguientes categorías……",
+   "opciones": [
+    "L1 y L2",
+    "L3 y L4",
+    "L5",
+    "Todas las anteriores"
+   ],
+   "grupo": "especifica",
+   "tema": "Licencias de conducir",
+   "explicacion": "Fundamento: Artículo 9 del Reglamento de Licencias",
+   "correcta": 3
+  },
+  {
+   "id": 228,
+   "pregunta": "¿Cuál es el seguro obligatorio para prestar el servicio de transporte en vehículos menores? (i) AFOCAT o SOAT;",
+   "opciones": [
+    "AFOCAT o SOAT;",
+    "Seguro Complementario de Riesgo;",
+    "Póliza de Responsabilidad Civil frente a Terceros.",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Articulo 11 del Reglamento Nacional de Vehículos Menores.",
+   "correcta": 0
+  },
+  {
+   "id": 229,
+   "pregunta": "¿Cuál es el organismo competente para autorizar y fiscalizar el servicio?",
+   "opciones": [
+    "Gobiernos Regionales",
+    "Ministerio de Transportes y Comunicaciones",
+    "Municipalidades Distritales.",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Articulo 4 del Reglamento Nacional de Vehículos Menores.",
+   "correcta": 2
+  },
+  {
+   "id": 230,
+   "pregunta": "¿En qué lugares se encuentra permitida la prestación del servicio de vehículos menores?",
+   "opciones": [
+    "Vías arteriales",
+    "En las vías urbanas que determine la Municipalidad Distrital competente, donde no exista o sea deficiente el servicio de transporte público urbano masivo.",
+    "En las vías alimentadoras de rutas consideradas en el plan Regulador de cada Municipalidad Provincial, donde no exista o sea deficiente el servicio de transporte público urbano masivo.",
+    "b y c son correctas"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Articulo 18 del Reglamento Nacional de Vehículos Menores.",
+   "correcta": 3
+  },
+  {
+   "id": 231,
+   "pregunta": "La velocidad máxima de circulación de un vehículo menor empleado para el Servicio Especial no excederá los",
+   "opciones": [
+    "30 kilómetros por hora",
+    "50 kilómetros por hora",
+    "70 kilómetros por hora.",
+    "Ninguna de las anteriores"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Articulo 18 del Reglamento Nacional de Vehículos Menores.",
+   "correcta": 0
+  },
+  {
+   "id": 233,
+   "pregunta": "En caso de accidentes de tránsito cómo debe proceder un transportista autorizado",
+   "opciones": [
+    "seguir circulando a fin de evitar congestión vehicular",
+    "seguir circulando y advertir a las autoridades del hecho con posterioridad al evento",
+    "comunicar de inmediato a las autoridades competentes, efectuando las acciones necesarias para que la(s) víctima(s) reciba(n) una atención adecuada y oportuna",
+    "comunicar de inmediato a los Bomberos, realizando las acciones necesarias para evitar congestión vehicular"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Artículo 20 Reglamento de Transportes de vehículos menores",
+   "correcta": 2
+  },
+  {
+   "id": 234,
+   "pregunta": "¿Cuáles son las consecuencias para prestar el servicio sin contar con Permiso?",
+   "opciones": [
+    "Amonestación verbal",
+    "únicamente multa",
+    "multa fijada por la autoridad municipal",
+    "retención e internamiento del vehículo, siendo liberado previo pago de la multa fijada por autoridad municipal"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Artículo 27 Reglamento de Transportes de vehículos menores",
+   "correcta": 3
+  },
+  {
+   "id": 235,
+   "pregunta": "¿Cuál es la categoría del vehículo exigida para prestar el servicio?",
+   "opciones": [
+    "L3",
+    "L2",
+    "L5",
+    "b y c son correctas"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Artículo 26 RNV",
+   "correcta": 2
+  },
+  {
+   "id": 236,
+   "pregunta": "¿Cuál no es exigible para prestar el servicio?",
+   "opciones": [
+    "Parachoque",
+    "láminas retroreflectivas",
+    "protectores laterales",
+    "a y b son correctas"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Artículo 26 RNV",
+   "correcta": 3
+  },
+  {
+   "id": 237,
+   "pregunta": "Es una obligación de un conductor de un vehículo que transporta carga",
+   "opciones": [
+    "que la carga solo se encuentre debidamente acomodada",
+    "que la carga no sobrepase las dimensiones de la carrocería",
+    "que la carga esté adecuadamente acomodada, sujeta y cubierta de forma tal que no ponga en peligro a las personas u otros vehículos usuarios de la vía",
+    "b y c son correctas"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Artículo 100 RETRAN",
+   "correcta": 3
+  },
+  {
+   "id": 238,
+   "pregunta": "Se encuentra prohibido que el conductor de un vehículo menor automotor o no motorizado",
+   "opciones": [
+    "se sujete a otro vehículo que transite por la vía pública",
+    "la exhibición de Placa Única de Rodaje",
+    "conducir por las vías locales autorizadas por la autoridad competente",
+    "a y c son correctas"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Artículo 103 RETRAN",
+   "correcta": 0
+  },
+  {
+   "id": 239,
+   "pregunta": "Son obligaciones de un conductor y acompañante de una motocicleta o cualquier otro tipo de ciclomotor o de una bicicleta",
+   "opciones": [
+    "usar casco protector autorizado",
+    "usar anteojos protectores cuando el casco no tenga protector cortaviento o el vehículo carezca de parabrisas",
+    "uso de GPS",
+    "a y b son correctas"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Artículo 105 RETRAN",
+   "correcta": 3
+  },
+  {
+   "id": 240,
+   "pregunta": "Cuál es el carril en el cual los vehículos menores",
+   "opciones": [
+    "carril de la derecha, de manera ordenada y sin hacer maniobras que pongan en riesgo la vida de los ocupantes del vehículo y de la de terceros",
+    "Carril central, de manera ordenada y sin hacer maniobras que pongan en riesgo la vida de los ocupantes del vehículo y de la de terceros",
+    "Carril izquierdo, de manera ordenada y sin hacer maniobras que pongan en riesgo la vida de los ocupantes del vehículo y de la de terceros",
+    "por el carril donde exista menos congestión vehicular, de manera ordenada y sin hacer maniobras que pongan en riesgo la vida de los ocupantes del vehículo y de la de terceros"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Artículo 146 RETRAN",
+   "correcta": 0
+  },
+  {
+   "id": 241,
+   "pregunta": "Los vehículos menores, motorizados o no motorizados, que presten servicio de transporte público especial de pasajeros, pueden circular por las siguientes vías",
+   "opciones": [
+    "las que señalen las autoridades competentes",
+    "vías expresas o pasos a desnivel",
+    "la red vial nacional, regional o departamental",
+    "la red vial nacional, regional o departamental siempre que la autoridad competente lo permita"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Artículo 157 RETRAN",
+   "correcta": 0
+  },
+  {
+   "id": 242,
+   "pregunta": "Los vehículos automotores de la categoría L5 deberán usar alternativamente",
+   "opciones": [
+    "cinturones de seguridad para los asientos de los pasajeros",
+    "uno o más soportes fijados a su estructura, que permitan a los pasajeros asirse de ellos mientras son transportados",
+    "asientos acolchados",
+    "puertas fijadas a su estructura para seguridad de los pasajeros"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Artículo 253 RETRAN",
+   "correcta": 1
+  },
+  {
+   "id": 243,
+   "pregunta": "Se encuentra permitido que el conductor de un vehículo menor automotor o no motorizado ….",
+   "opciones": [
+    "lleve carga o pasajeros que dificulten su visibilidad, equilibrio y adecuada conducción",
+    "transportar la cantidad de personas que ocupen asientos especialmente acondicionados para tal objeto",
+    "circular por las vías autorizadas por la autoridad competente",
+    "b y c son correctas"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Artículo 104 RETRAN",
+   "correcta": 3
+  },
+  {
+   "id": 244,
+   "pregunta": "Son obligaciones de un conductor de un vehículo menor autorizado para transporte carga",
+   "opciones": [
+    "asegurarse que la carga no sea arrastrada",
+    "asegurarse que la carga no comprometa la estabilidad y conducción del vehículo",
+    "asegurarse que la carga no oculte las luces, dispositivos reflectivos o la Placa Única Nacional de Rodaje y no afecte la visibilidad",
+    "Todas son correctas"
+   ],
+   "grupo": "especifica",
+   "tema": "Servicio de transporte",
+   "explicacion": "Fundamento: Artículo 101 RETRAN",
+   "correcta": 3
+  }
+ ]
+}

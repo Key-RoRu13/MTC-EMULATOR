@@ -1,0 +1,65 @@
+{
+ "A-I": {
+  "47": {
+   "aviso": "Desde 2026, la Ley 32616 fija la suspensión en 6 meses la primera vez y 1 año la segunda. A la tercera, la licencia se cancela."
+  },
+  "54": {
+   "fuera": true,
+   "aviso": "Pregunta desactualizada. El balotario marca 40 km/h, pero desde julio de 2022 el límite en calles y jirones es 30 km/h (D.S. 025-2021-MTC)."
+  },
+  "55": {
+   "fuera": true,
+   "aviso": "Pregunta desactualizada. El balotario marca 60 km/h, pero desde julio de 2022 el límite en avenidas es 50 km/h (D.S. 025-2021-MTC)."
+  },
+  "160": {
+   "aviso": "La respuesta sigue siendo válida, pero el límite general en avenidas ya no es 60: desde julio de 2022 es 50 km/h."
+  }
+ },
+ "B-IIa": {
+  "88": {
+   "pregunta": "Los puntos generados por cada infracción tendrán una vigencia de ______, contados desde la fecha en que quede firme la sanción en sede administrativa."
+  },
+  "103": {
+   "pregunta": "______ tienen, por lo general, forma rectangular, con su mayor dimensión horizontal.",
+   "opciones": [
+    "Las señales reguladoras",
+    "Las señales preventivas",
+    "Las señales informativas",
+    "Ninguna de las anteriores."
+   ]
+  }
+ },
+ "B-IIb": {
+  "88": {
+   "pregunta": "Los puntos generados por cada infracción tendrán una vigencia de ______, contados desde la fecha en que quede firme la sanción en sede administrativa."
+  },
+  "103": {
+   "pregunta": "______ tienen, por lo general, forma rectangular, con su mayor dimensión horizontal.",
+   "opciones": [
+    "Las señales reguladoras",
+    "Las señales preventivas",
+    "Las señales informativas",
+    "Ninguna de las anteriores."
+   ]
+  }
+ },
+ "B-IIc": {
+  "88": {
+   "pregunta": "Los puntos generados por cada infracción tendrán una vigencia de ______, contados desde la fecha en que quede firme la sanción en sede administrativa."
+  },
+  "103": {
+   "pregunta": "______ tienen, por lo general, forma rectangular, con su mayor dimensión horizontal.",
+   "opciones": [
+    "Las señales reguladoras",
+    "Las señales preventivas",
+    "Las señales informativas",
+    "Ninguna de las anteriores."
+   ]
+  }
+ },
+ "A-IIb": {
+  "244": {
+   "explicacion": "Fundamento: Numeral 3.36 del artículo 3 del RENAT"
+  }
+ }
+}

@@ -1,0 +1,83 @@
+[
+ {
+  "id": "A-I",
+  "nombre": "A-I",
+  "detalle": "Autos y camionetas particulares",
+  "archivo": "datos/A-I.json",
+  "oficial": true,
+  "pdf": "balotarios/A-I.pdf",
+  "total": 200
+ },
+ {
+  "id": "A-IIa",
+  "nombre": "A-IIa",
+  "detalle": "Profesional",
+  "archivo": "datos/A-IIa.json",
+  "oficial": true,
+  "pdf": "balotarios/A-IIa.pdf",
+  "total": 224
+ },
+ {
+  "id": "A-IIb",
+  "nombre": "A-IIb",
+  "detalle": "Profesional",
+  "archivo": "datos/A-IIb.json",
+  "oficial": true,
+  "pdf": "balotarios/A-IIb.pdf",
+  "total": 270
+ },
+ {
+  "id": "A-IIIa",
+  "nombre": "A-IIIa",
+  "detalle": "Profesional",
+  "archivo": "datos/A-IIIa.json",
+  "oficial": true,
+  "pdf": "balotarios/A-IIIa.pdf",
+  "total": 271
+ },
+ {
+  "id": "A-IIIb",
+  "nombre": "A-IIIb",
+  "detalle": "Profesional",
+  "archivo": "datos/A-IIIb.json",
+  "oficial": true,
+  "pdf": "balotarios/A-IIIb.pdf",
+  "total": 270
+ },
+ {
+  "id": "A-IIIc",
+  "nombre": "A-IIIc",
+  "detalle": "Profesional",
+  "archivo": "datos/A-IIIc.json",
+  "oficial": true,
+  "pdf": "balotarios/A-IIIc.pdf",
+  "total": 338
+ },
+ {
+  "id": "B-IIa",
+  "nombre": "B-IIa",
+  "detalle": "Vehículos menores",
+  "archivo": "datos/B-IIa.json",
+  "oficial": true,
+  "pdf": "balotarios/B-IIa.pdf",
+  "total": 204
+ },
+ {
+  "id": "B-IIb",
+  "nombre": "B-IIb",
+  "detalle": "Motocicletas",
+  "archivo": "datos/B-IIb.json",
+  "oficial": true,
+  "pdf": "balotarios/B-IIb.pdf",
+  "total": 204
+ },
+ {
+  "id": "B-IIc",
+  "nombre": "B-IIc",
+  "detalle": "Mototaxis",
+  "archivo": "datos/B-IIc.json",
+  "oficial": true,
+  "pdf": "balotarios/B-IIc.pdf",
+  "total": 243
+ }
+]

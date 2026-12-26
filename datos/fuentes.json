@@ -1,0 +1,86 @@
+{
+ "consultado": "diciembre de 2026",
+ "categorias": [
+  {
+   "id": "A-I",
+   "detalle": "Autos y camionetas particulares",
+   "norma": "R.D. 5980-2017-MTC/15",
+   "url": "https://portal.mtc.gob.pe/transportes/terrestre/licencias/documentos/licencias/CLASE_A_CATEGOR%C3%8DA_I%20-%20NUEVO.pdf"
+  },
+  {
+   "id": "A-IIa",
+   "detalle": "Profesional",
+   "url": "https://portal.mtc.gob.pe/transportes/terrestre/licencias/documentos/licencias/CLASE_A_CATEGOR%C3%8DA_IIA%20-%20NUEVO.pdf"
+  },
+  {
+   "id": "A-IIb",
+   "detalle": "Profesional",
+   "url": "https://portal.mtc.gob.pe/transportes/terrestre/licencias/documentos/licencias/CLASE_A_CATEGOR%C3%8DA_IIB%20-%20NUEVO.pdf"
+  },
+  {
+   "id": "A-IIIa",
+   "detalle": "Profesional",
+   "url": "https://portal.mtc.gob.pe/transportes/terrestre/licencias/documentos/licencias/CLASE_A_CATEGOR%C3%8DA_IIIA%20-%20NUEVO.pdf"
+  },
+  {
+   "id": "A-IIIb",
+   "detalle": "Profesional",
+   "url": "https://portal.mtc.gob.pe/transportes/terrestre/licencias/documentos/licencias/CLASE_A_CATEGOR%C3%8DA_IIIB%20-%20NUEVO.pdf"
+  },
+  {
+   "id": "A-IIIc",
+   "detalle": "Profesional",
+   "url": "https://portal.mtc.gob.pe/transportes/terrestre/licencias/documentos/licencias/CLASE_A_CATEGOR%C3%8DA_IIIC%20-%20NUEVO.pdf"
+  },
+  {
+   "id": "B-IIa",
+   "detalle": "Vehículos menores",
+   "norma": "R.D. 004-2020-MTC/18, anexo I",
+   "url": "https://munipalpa.gob.pe/balotario/balotario.pdf"
+  },
+  {
+   "id": "B-IIb",
+   "detalle": "Motocicletas",
+   "norma": "R.D. 004-2020-MTC/18, anexo I",
+   "url": "https://munipalpa.gob.pe/balotario/balotario.pdf"
+  },
+  {
+   "id": "B-IIc",
+   "detalle": "Mototaxis",
+   "norma": "R.D. 004-2020-MTC/18, anexo II",
+   "url": "https://munipalpa.gob.pe/balotario/balotario.pdf"
+  }
+ ],
+ "normas": [
+  {
+   "titulo": "Balotarios oficiales de todas las categorías",
+   "fuente": "MTC, gob.pe",
+   "url": "https://www.gob.pe/institucion/mtc/informes-publicaciones/1928110-examen-de-conocimientos-para-postulantes-a-licencias-de-conducir"
+  },
+  {
+   "titulo": "Reglas del examen de conocimientos (R.D. 3748-2016-MTC/15)",
+   "fuente": "MTC, gob.pe",
+   "url": "https://cdn.www.gob.pe/uploads/document/file/1897568/R.D.%20N%C2%BA%203748-2016-mtc/15%20que%20establece%20los%20%E2%80%9CT%C3%B3picos%20de%20la%20Evaluaci%C3%B3n%20de%20conocimientos%20en%20la%20conducci%C3%B3n%20para%20postulantes%20a%20licencias%20de%20conducir%E2%80%9D..pdf?v=1621285687"
+  },
+  {
+   "titulo": "Reglamento Nacional de Tránsito (D.S. 016-2009-MTC)",
+   "fuente": "El Peruano",
+   "url": "https://diariooficial.elperuano.pe/Normas/obtenerDocumento?idNorma=53"
+  },
+  {
+   "titulo": "Límites de velocidad vigentes en zonas urbanas",
+   "fuente": "gob.pe",
+   "url": "https://www.gob.pe/26617-nuevos-limites-de-velocidad-en-zonas-urbanas-a-nivel-nacional"
+  },
+  {
+   "titulo": "Ley 32616, licencias de conducir por puntos",
+   "fuente": "El Peruano",
+   "url": "https://busquedas.elperuano.pe/dispositivo/NL/2520331-1"
+  },
+  {
+   "titulo": "Simulacro oficial del MTC",
+   "fuente": "MTC",
+   "url": "https://sierdgtt.mtc.gob.pe/"
+  }
+ ]
+}

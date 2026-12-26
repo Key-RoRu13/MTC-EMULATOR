@@ -1,0 +1,710 @@
+{
+ "categoria": "Muestra",
+ "oficial": false,
+ "preguntas": [
+  {
+   "id": 1,
+   "tema": "Señales de tránsito",
+   "pregunta": "¿Qué debes hacer ante esta señal?",
+   "opciones": [
+    "Tocar la bocina y avanzar",
+    "Reducir la velocidad y seguir sin detenerte",
+    "Detenerte por completo y continuar solo cuando sea seguro",
+    "Detenerte solo si ves a un policía"
+   ],
+   "correcta": 2,
+   "explicacion": "PARE exige detención total, aunque no veas venir a nadie.",
+   "imagen": "datos/img/muestra/pare.svg"
+  },
+  {
+   "id": 2,
+   "tema": "Señales de tránsito",
+   "pregunta": "¿Qué indica esta señal?",
+   "opciones": [
+    "Tienes preferencia de paso",
+    "Debes detenerte siempre, haya o no vehículos",
+    "La vía termina más adelante",
+    "Debes ceder el paso a quienes circulan por la otra vía"
+   ],
+   "correcta": 3,
+   "explicacion": "Es ceda el paso: reduces y, si hace falta, te detienes para dejar pasar.",
+   "imagen": "datos/img/muestra/ceda.svg"
+  },
+  {
+   "id": 3,
+   "tema": "Señales de tránsito",
+   "pregunta": "¿Qué prohíbe esta señal?",
+   "opciones": [
+    "Voltear a la derecha",
+    "Voltear a la izquierda",
+    "Estacionar en el lado izquierdo",
+    "Adelantar por la izquierda"
+   ],
+   "correcta": 1,
+   "explicacion": "La flecha muestra la maniobra y la barra roja la prohíbe.",
+   "imagen": "datos/img/muestra/no-izquierda.svg"
+  },
+  {
+   "id": 4,
+   "tema": "Señales de tránsito",
+   "pregunta": "¿Qué prohíbe esta señal?",
+   "opciones": [
+    "Circular por una rotonda",
+    "Retroceder para estacionar",
+    "Voltear en U",
+    "Seguir de frente"
+   ],
+   "correcta": 2,
+   "explicacion": "No puedes dar la vuelta para tomar el sentido contrario.",
+   "imagen": "datos/img/muestra/no-u.svg"
+  },
+  {
+   "id": 5,
+   "tema": "Señales de tránsito",
+   "pregunta": "¿Qué prohíbe esta señal?",
+   "opciones": [
+    "Circular en sentido este",
+    "Estacionar",
+    "Entrar con equipaje",
+    "Usar la vía a los escolares"
+   ],
+   "correcta": 1,
+   "explicacion": "La E tachada corresponde a prohibido estacionar.",
+   "imagen": "datos/img/muestra/no-estacionar.svg"
+  },
+  {
+   "id": 6,
+   "tema": "Señales de tránsito",
+   "pregunta": "¿Qué significa esta señal?",
+   "opciones": [
+    "Faltan 50 km para la próxima ciudad",
+    "Debes guardar 50 m de distancia",
+    "La velocidad máxima permitida es 50 km/h",
+    "La velocidad mínima permitida es 50 km/h"
+   ],
+   "correcta": 2,
+   "explicacion": "El círculo con borde rojo indica un límite máximo.",
+   "imagen": "datos/img/muestra/max-50.svg"
+  },
+  {
+   "id": 7,
+   "tema": "Señales de tránsito",
+   "pregunta": "¿Qué te advierte esta señal?",
+   "opciones": [
+    "Que es obligatorio voltear a la derecha",
+    "Un estacionamiento a la derecha",
+    "Que el carril derecho está cerrado",
+    "Una curva a la derecha más adelante"
+   ],
+   "correcta": 3,
+   "explicacion": "El rombo amarillo previene. No obliga a voltear: te pide bajar la velocidad.",
+   "imagen": "datos/img/muestra/curva.svg"
+  },
+  {
+   "id": 8,
+   "tema": "Señales de tránsito",
+   "pregunta": "¿Qué te advierte esta señal?",
+   "opciones": [
+    "Que hay un control policial",
+    "Que hay un semáforo más adelante",
+    "Que debes detenerte en ese punto",
+    "Que el semáforo está malogrado"
+   ],
+   "correcta": 1,
+   "explicacion": "Es una señal preventiva: prepárate para detenerte.",
+   "imagen": "datos/img/muestra/semaforo.svg"
+  },
+  {
+   "id": 9,
+   "tema": "Señales de tránsito",
+   "pregunta": "¿Qué te advierte esta señal?",
+   "opciones": [
+    "Un hospital cercano",
+    "Un cementerio",
+    "Una intersección de vías",
+    "El fin de la carretera"
+   ],
+   "correcta": 2,
+   "explicacion": "El símbolo representa dos vías que se cruzan.",
+   "imagen": "datos/img/muestra/cruce.svg"
+  },
+  {
+   "id": 10,
+   "tema": "Señales de tránsito",
+   "pregunta": "¿Qué te advierte esta señal?",
+   "opciones": [
+    "Un puente angosto",
+    "Una pendiente peligrosa",
+    "Una zona de derrumbes",
+    "Un resalto o rompemuelle en la vía"
+   ],
+   "correcta": 3,
+   "explicacion": "Reduce antes de llegar para no perder el control.",
+   "imagen": "datos/img/muestra/resalto.svg"
+  },
+  {
+   "id": 11,
+   "tema": "Señales de tránsito",
+   "pregunta": "¿Qué te advierte esta señal?",
+   "opciones": [
+    "Que es obligatorio cambiar de carril",
+    "Que la vía tiene tránsito en ambos sentidos",
+    "Que puedes adelantar por ambos lados",
+    "Que la vía se divide en dos carreteras"
+   ],
+   "correcta": 1,
+   "explicacion": "Mantén tu derecha: vienen vehículos de frente.",
+   "imagen": "datos/img/muestra/doble.svg"
+  },
+  {
+   "id": 12,
+   "tema": "Señales de tránsito",
+   "pregunta": "¿Qué debes hacer al ver esta señal?",
+   "opciones": [
+    "Estacionar para esperar pasajeros",
+    "Acelerar para pasar antes que los peatones",
+    "Tocar la bocina hasta pasar",
+    "Reducir la velocidad y estar listo para ceder el paso a peatones"
+   ],
+   "correcta": 3,
+   "explicacion": "Advierte presencia o cruce de peatones.",
+   "imagen": "datos/img/muestra/peatones.svg"
+  },
+  {
+   "id": 13,
+   "tema": "Señales de tránsito",
+   "pregunta": "¿Qué indican las señales de color naranja como esta?",
+   "opciones": [
+    "Una vía exclusiva para maquinaria",
+    "Un servicio de auxilio mecánico",
+    "Trabajos temporales en la vía",
+    "Una zona turística"
+   ],
+   "correcta": 2,
+   "explicacion": "El naranja se usa para obras y situaciones temporales.",
+   "imagen": "datos/img/muestra/obras.svg"
+  },
+  {
+   "id": 14,
+   "tema": "Señales de tránsito",
+   "pregunta": "¿Qué tipo de señal es esta?",
+   "opciones": [
+    "Reguladora: prohíbe el ingreso",
+    "De obras: anuncia un desvío",
+    "Informativa: indica un hospital",
+    "Preventiva: advierte un helipuerto"
+   ],
+   "correcta": 2,
+   "explicacion": "Las señales azules de servicio informan; no ordenan ni prohíben.",
+   "imagen": "datos/img/muestra/hospital.svg"
+  },
+  {
+   "id": 15,
+   "tema": "Señales de tránsito",
+   "pregunta": "Esta cruz junto a la vía señala:",
+   "opciones": [
+    "Una vía cerrada",
+    "Una zona de accidentes",
+    "Un cruce de peatones",
+    "Un cruce a nivel con una línea férrea"
+   ],
+   "correcta": 3,
+   "explicacion": "Detente, mira y escucha. El tren tiene preferencia y no puede frenar en corto.",
+   "imagen": "datos/img/muestra/tren.svg"
+  },
+  {
+   "id": 16,
+   "tema": "Semáforos y marcas viales",
+   "pregunta": "En una vía de doble sentido, la línea central amarilla continua significa que:",
+   "opciones": [
+    "No debes cruzarla para adelantar",
+    "Puedes cruzarla para adelantar si tocas la bocina",
+    "Separa carriles del mismo sentido",
+    "Marca un lugar para estacionar"
+   ],
+   "correcta": 0,
+   "explicacion": "La línea continua prohíbe cruzar; la amarilla separa sentidos opuestos."
+  },
+  {
+   "id": 17,
+   "tema": "Semáforos y marcas viales",
+   "pregunta": "Una línea central amarilla discontinua te permite:",
+   "opciones": [
+    "Cruzarla para adelantar si es seguro",
+    "Exceder el límite de velocidad al adelantar",
+    "Circular siempre por el carril contrario",
+    "Estacionar sobre ella"
+   ],
+   "correcta": 0,
+   "explicacion": "Permite la maniobra, pero solo con visibilidad y espacio suficientes."
+  },
+  {
+   "id": 18,
+   "tema": "Semáforos y marcas viales",
+   "pregunta": "¿Qué separan las líneas blancas discontinuas entre carriles?",
+   "opciones": [
+    "La ciclovía del jardín",
+    "Carriles que van en el mismo sentido",
+    "Carriles de sentidos opuestos",
+    "La calzada de la vereda"
+   ],
+   "correcta": 1,
+   "explicacion": "Blanco: mismo sentido. Amarillo: sentidos opuestos."
+  },
+  {
+   "id": 19,
+   "tema": "Semáforos y marcas viales",
+   "pregunta": "¿Dónde debes detenerte cuando hay una línea de parada?",
+   "opciones": [
+    "En el centro de la intersección",
+    "Antes de la línea",
+    "Después de cruzar la línea",
+    "Sobre el paso de peatones"
+   ],
+   "correcta": 1,
+   "explicacion": "Así dejas libre el cruce para los peatones."
+  },
+  {
+   "id": 20,
+   "tema": "Semáforos y marcas viales",
+   "pregunta": "El semáforo cambia a ámbar cuando te acercas. ¿Qué haces?",
+   "opciones": [
+    "Retrocedes unos metros",
+    "Aceleras para ganar al rojo",
+    "Tocas la bocina y continúas",
+    "Te detienes, salvo que ya no puedas hacerlo con seguridad"
+   ],
+   "correcta": 3,
+   "explicacion": "El ámbar previene el rojo; no es una invitación a acelerar."
+  },
+  {
+   "id": 21,
+   "tema": "Semáforos y marcas viales",
+   "pregunta": "Una luz roja intermitente equivale a:",
+   "opciones": [
+    "Una señal de PARE",
+    "Luz verde con precaución",
+    "Una señal de ceda el paso",
+    "Un semáforo apagado que debes ignorar"
+   ],
+   "correcta": 0,
+   "explicacion": "Detente por completo y avanza solo cuando sea seguro."
+  },
+  {
+   "id": 22,
+   "tema": "Semáforos y marcas viales",
+   "pregunta": "Ante una luz ámbar intermitente debes:",
+   "opciones": [
+    "Detenerte hasta que cambie a verde",
+    "Avanzar con precaución",
+    "Acelerar",
+    "Dar la vuelta en U"
+   ],
+   "correcta": 1,
+   "explicacion": "Indica que debes extremar la precaución al cruzar."
+  },
+  {
+   "id": 23,
+   "tema": "Semáforos y marcas viales",
+   "pregunta": "Tienes luz verde, pero la intersección está congestionada. ¿Qué haces?",
+   "opciones": [
+    "Tocas la bocina para que te abran paso",
+    "Entras porque tienes luz verde",
+    "Avanzas por la vereda",
+    "Esperas antes del cruce hasta tener espacio para pasar"
+   ],
+   "correcta": 3,
+   "explicacion": "Aun con verde, no debes bloquear la intersección."
+  },
+  {
+   "id": 24,
+   "tema": "Semáforos y marcas viales",
+   "pregunta": "Un policía de tránsito te indica avanzar y el semáforo está en rojo. ¿A quién obedeces?",
+   "opciones": [
+    "A los demás conductores",
+    "Al policía",
+    "A nadie: esperas a que coincidan",
+    "Al semáforo"
+   ],
+   "correcta": 1,
+   "explicacion": "Las indicaciones del policía asignado al tránsito prevalecen."
+  },
+  {
+   "id": 25,
+   "tema": "Semáforos y marcas viales",
+   "pregunta": "El policía de tránsito está de frente o de espaldas a ti. ¿Qué significa?",
+   "opciones": [
+    "Debes voltear a la derecha",
+    "Debes detenerte",
+    "Puedes avanzar",
+    "Debes acelerar"
+   ],
+   "correcta": 1,
+   "explicacion": "De frente o de espaldas: detente. De perfil: puedes continuar."
+  },
+  {
+   "id": 26,
+   "tema": "Circulación y preferencia de paso",
+   "pregunta": "Dos vehículos llegan al mismo tiempo a un cruce sin señales. ¿Quién pasa primero?",
+   "opciones": [
+    "El que va más rápido",
+    "El más grande",
+    "El que toca primero la bocina",
+    "El que se aproxima por la derecha del otro"
+   ],
+   "correcta": 3,
+   "explicacion": "Ante llegada simultánea, cedes a quien está a tu derecha."
+  },
+  {
+   "id": 27,
+   "tema": "Circulación y preferencia de paso",
+   "pregunta": "En una rotonda sin señalización, ¿quién tiene preferencia?",
+   "opciones": [
+    "El vehículo que ya circula dentro",
+    "El vehículo que va a ingresar",
+    "El vehículo más veloz",
+    "El vehículo más pesado"
+   ],
+   "correcta": 0,
+   "explicacion": "Quien ingresa cede el paso a quien ya está circulando."
+  },
+  {
+   "id": 28,
+   "tema": "Circulación y preferencia de paso",
+   "pregunta": "Vas a voltear a la izquierda y viene un vehículo de frente que sigue recto. ¿Qué haces?",
+   "opciones": [
+    "Le cedes el paso",
+    "Volteas primero porque encendiste la direccional",
+    "Le haces cambio de luces y pasas",
+    "Aceleras para completar el giro"
+   ],
+   "correcta": 0,
+   "explicacion": "El giro a la izquierda cruza su trayectoria, por eso esperas."
+  },
+  {
+   "id": 29,
+   "tema": "Circulación y preferencia de paso",
+   "pregunta": "Se acerca una ambulancia con sirena y luces encendidas. ¿Qué haces?",
+   "opciones": [
+    "Mantienes tu carril y velocidad",
+    "La sigues de cerca para avanzar más rápido",
+    "Frenas de golpe donde estés",
+    "Le dejas libre el paso, orillándote con seguridad"
+   ],
+   "correcta": 3,
+   "explicacion": "Facilita el paso sin crear otro riesgo."
+  },
+  {
+   "id": 30,
+   "tema": "Circulación y preferencia de paso",
+   "pregunta": "Un peatón está cruzando por el paso peatonal. ¿Qué haces?",
+   "opciones": [
+    "Lo esquivas por el otro carril",
+    "Te detienes y esperas a que termine de cruzar",
+    "Tocas la bocina para que se apure",
+    "Pasas si aún está lejos de tu carril"
+   ],
+   "correcta": 1,
+   "explicacion": "Quien cruza por el paso peatonal tiene preferencia."
+  },
+  {
+   "id": 31,
+   "tema": "Circulación y preferencia de paso",
+   "pregunta": "Sales de un garaje hacia la calle. ¿Quién tiene preferencia?",
+   "opciones": [
+    "Solo los vehículos, no los peatones",
+    "Tú, porque estás saliendo",
+    "El primero que avance",
+    "Los peatones y los vehículos que circulan por la vía"
+   ],
+   "correcta": 3,
+   "explicacion": "Quien se incorpora a la vía cede el paso."
+  },
+  {
+   "id": 32,
+   "tema": "Circulación y preferencia de paso",
+   "pregunta": "Como regla general, ¿por qué lado se adelanta?",
+   "opciones": [
+    "Por la izquierda",
+    "Por la berma",
+    "Por la derecha",
+    "Por cualquier lado"
+   ],
+   "correcta": 0,
+   "explicacion": "Luego regresas a tu carril cuando ves completo al vehículo que adelantaste."
+  },
+  {
+   "id": 33,
+   "tema": "Circulación y preferencia de paso",
+   "pregunta": "¿En cuál de estos lugares no debes adelantar?",
+   "opciones": [
+    "En un tramo donde la señalización lo permite",
+    "En un tramo recto con línea discontinua y visibilidad",
+    "En una curva sin visibilidad",
+    "En una vía despejada con dos carriles por sentido"
+   ],
+   "correcta": 2,
+   "explicacion": "Sin visibilidad no sabes si viene otro vehículo de frente."
+  },
+  {
+   "id": 34,
+   "tema": "Circulación y preferencia de paso",
+   "pregunta": "¿Cuándo debes encender la luz direccional?",
+   "opciones": [
+    "Mientras terminas la maniobra",
+    "Solo si hay un policía",
+    "Antes de girar o cambiar de carril, con anticipación",
+    "Solo de noche"
+   ],
+   "correcta": 2,
+   "explicacion": "Avisar antes da tiempo de reaccionar a los demás."
+  },
+  {
+   "id": 35,
+   "tema": "Circulación y preferencia de paso",
+   "pregunta": "¿Dónde está prohibido estacionar?",
+   "opciones": [
+    "En un espacio marcado para estacionar",
+    "En una playa de estacionamiento",
+    "Frente a la entrada de un garaje",
+    "En un lugar donde una señal lo permite"
+   ],
+   "correcta": 2,
+   "explicacion": "Bloquearías la entrada y salida de otros vehículos."
+  },
+  {
+   "id": 36,
+   "tema": "Circulación y preferencia de paso",
+   "pregunta": "¿Quiénes deben usar cinturón de seguridad en un auto?",
+   "opciones": [
+    "Solo el conductor",
+    "Solo quienes viajan por carretera",
+    "El conductor y todos los pasajeros",
+    "Solo quienes van adelante"
+   ],
+   "correcta": 2,
+   "explicacion": "Protege en todos los asientos y en cualquier recorrido."
+  },
+  {
+   "id": 37,
+   "tema": "Circulación y preferencia de paso",
+   "pregunta": "Recibes una llamada mientras conduces. ¿Qué es lo correcto?",
+   "opciones": [
+    "Detenerte en un lugar seguro y permitido antes de usar el celular",
+    "Contestar solo si vas despacio",
+    "Contestar con una mano",
+    "Escribir un mensaje en el semáforo"
+   ],
+   "correcta": 0,
+   "explicacion": "Usar el celular en la mano distrae y es una infracción."
+  },
+  {
+   "id": 38,
+   "tema": "Velocidad",
+   "pregunta": "En zona urbana, ¿cuál es la velocidad máxima en calles y jirones?",
+   "opciones": [
+    "50 km/h",
+    "40 km/h",
+    "60 km/h",
+    "30 km/h"
+   ],
+   "correcta": 3,
+   "explicacion": "El D.S. 025-2021-MTC la redujo de 40 a 30 km/h."
+  },
+  {
+   "id": 39,
+   "tema": "Velocidad",
+   "pregunta": "En zona urbana, ¿cuál es la velocidad máxima en avenidas?",
+   "opciones": [
+    "50 km/h",
+    "60 km/h",
+    "70 km/h",
+    "40 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "El D.S. 025-2021-MTC la redujo de 60 a 50 km/h."
+  },
+  {
+   "id": 40,
+   "tema": "Velocidad",
+   "pregunta": "¿Cuál es la velocidad máxima frente a una zona escolar?",
+   "opciones": [
+    "30 km/h",
+    "50 km/h",
+    "60 km/h",
+    "45 km/h"
+   ],
+   "correcta": 0,
+   "explicacion": "Se aplica el límite de 30 km/h por la presencia de escolares."
+  },
+  {
+   "id": 41,
+   "tema": "Velocidad",
+   "pregunta": "Llueve fuerte y hay poca visibilidad. ¿A qué velocidad conduces?",
+   "opciones": [
+    "A una menor que el límite, según las condiciones",
+    "A la misma que los demás",
+    "Siempre al límite máximo",
+    "Más rápido, para salir pronto de la lluvia"
+   ],
+   "correcta": 0,
+   "explicacion": "El límite es para condiciones normales. Con lluvia, reduces."
+  },
+  {
+   "id": 42,
+   "tema": "Velocidad",
+   "pregunta": "¿Para qué sirve guardar distancia con el vehículo de adelante?",
+   "opciones": [
+    "Para ver mejor las placas",
+    "Para que otros puedan estacionar",
+    "Para tener tiempo y espacio de frenar",
+    "Para ahorrar combustible solamente"
+   ],
+   "correcta": 2,
+   "explicacion": "A mayor velocidad o con piso mojado, necesitas más distancia."
+  },
+  {
+   "id": 43,
+   "tema": "Documentos, seguro y alcohol",
+   "pregunta": "¿Qué cubre el SOAT?",
+   "opciones": [
+    "Las multas de tránsito",
+    "El robo del vehículo",
+    "Lesiones y muerte de ocupantes y terceros en un accidente",
+    "Los daños del vehículo"
+   ],
+   "correcta": 2,
+   "explicacion": "Cubre a las personas, no los daños materiales."
+  },
+  {
+   "id": 44,
+   "tema": "Documentos, seguro y alcohol",
+   "pregunta": "Al volante de un auto particular, ¿desde qué nivel de alcohol en la sangre se comete delito?",
+   "opciones": [
+    "Más de 1.5 gramos por litro",
+    "Más de 2 gramos por litro",
+    "Más de 0.5 gramos por litro",
+    "Más de 1 gramo por litro"
+   ],
+   "correcta": 2,
+   "explicacion": "Para transporte público o de carga el tope es menor: 0.25 g/l. Si bebiste, no manejes."
+  },
+  {
+   "id": 45,
+   "tema": "Documentos, seguro y alcohol",
+   "pregunta": "¿Qué comprueba la inspección técnica vehicular?",
+   "opciones": [
+    "Que el vehículo esté en condiciones de circular con seguridad",
+    "Que no tenga multas pendientes",
+    "Que el seguro cubra robos",
+    "Que el conductor sepa manejar"
+   ],
+   "correcta": 0,
+   "explicacion": "Revisa el estado del vehículo: frenos, luces, emisiones y otros sistemas."
+  },
+  {
+   "id": 46,
+   "tema": "Documentos, seguro y alcohol",
+   "pregunta": "Un policía de tránsito te pide tus documentos. ¿Qué haces?",
+   "opciones": [
+    "Le ofreces dinero para seguir",
+    "Continúas si tienes prisa",
+    "Muestras solo una foto del auto",
+    "Te detienes en un lugar seguro y los muestras"
+   ],
+   "correcta": 3,
+   "explicacion": "Estás obligado a acatar la intervención. Ofrecer dinero es delito."
+  },
+  {
+   "id": 47,
+   "tema": "Emergencias y mecánica",
+   "pregunta": "Hay un herido en un accidente, consciente y sin peligro inmediato. ¿Qué haces?",
+   "opciones": [
+    "No lo mueves, señalizas la zona y pides ayuda",
+    "Lo sientas y le das agua",
+    "Le quitas el casco o la ropa",
+    "Lo llevas de inmediato en tu auto"
+   ],
+   "correcta": 0,
+   "explicacion": "Moverlo puede agravar una lesión de columna. SAMU: 106. Bomberos: 116."
+  },
+  {
+   "id": 48,
+   "tema": "Emergencias y mecánica",
+   "pregunta": "Un herido sangra mucho del brazo. ¿Cuál es la primera medida?",
+   "opciones": [
+    "Esperar a que pare solo",
+    "Presionar la herida con una tela limpia",
+    "Pedirle que camine",
+    "Echar alcohol dentro de la herida"
+   ],
+   "correcta": 1,
+   "explicacion": "Haz presión directa y constante mientras llega la ayuda."
+  },
+  {
+   "id": 49,
+   "tema": "Emergencias y mecánica",
+   "pregunta": "Al pisar un charco, el auto patina y no responde al timón. ¿Qué haces?",
+   "opciones": [
+    "Sueltas el acelerador y evitas frenar o girar bruscamente",
+    "Frenas a fondo",
+    "Giras rápido hacia un lado",
+    "Aceleras para salir"
+   ],
+   "correcta": 0,
+   "explicacion": "Al perder velocidad, las llantas recuperan el contacto con el piso."
+  },
+  {
+   "id": 50,
+   "tema": "Emergencias y mecánica",
+   "pregunta": "Se enciende la luz roja de presión de aceite mientras manejas. ¿Qué haces?",
+   "opciones": [
+    "Te detienes en un lugar seguro y apagas el motor",
+    "Aceleras para que se apague",
+    "Sigues hasta llegar a casa",
+    "Enciendes el aire acondicionado"
+   ],
+   "correcta": 0,
+   "explicacion": "Sin presión de aceite el motor puede dañarse en poco tiempo."
+  },
+  {
+   "id": 51,
+   "tema": "Emergencias y mecánica",
+   "pregunta": "El motor se recalentó. ¿Qué no debes hacer?",
+   "opciones": [
+    "Esperar a que se enfríe",
+    "Apagar el motor",
+    "Detenerte en un lugar seguro",
+    "Abrir la tapa del radiador con el motor caliente"
+   ],
+   "correcta": 3,
+   "explicacion": "El líquido sale a presión y puede causarte quemaduras graves."
+  },
+  {
+   "id": 52,
+   "tema": "Emergencias y mecánica",
+   "pregunta": "Una llanta gastada en ambos bordes y no en el centro suele indicar:",
+   "opciones": [
+    "Exceso de presión de aire",
+    "Frenos nuevos",
+    "Batería descargada",
+    "Falta de presión de aire"
+   ],
+   "correcta": 3,
+   "explicacion": "Con poca presión, el peso se apoya en los bordes."
+  },
+  {
+   "id": 53,
+   "tema": "Emergencias y mecánica",
+   "pregunta": "De noche, un vehículo viene de frente. ¿Qué luces usas?",
+   "opciones": [
+    "Solo luces de estacionamiento",
+    "Luces bajas",
+    "Ninguna, para no molestar",
+    "Luces altas"
+   ],
+   "correcta": 1,
+   "explicacion": "Las luces altas encandilan al otro conductor."
+  }
+ ]
+}
